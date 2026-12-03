@@ -1,15 +1,15 @@
 {
   "hr_ordonnee_b": 1.8607,
   "permutation": {
-    "S_aveugle": -0.08573499162158138,
-    "moyenne_permutations": -0.00016704842003193953,
-    "ecart_type": 0.07311202804088565,
-    "z": -1.170367523572157,
+    "S_aveugle": 0.029995812925876386,
+    "moyenne_permutations": 0.0013510840110721638,
+    "ecart_type": 0.07346462523560993,
+    "z": 0.38991186333472905,
     "ok": true
   },
   "injection": {
-    "S_newton_moyen": 0.0053238963687117415,
-    "S_mond_moyen": 0.15045136658468095,
+    "S_newton_moyen": 0.005386746994674936,
+    "S_mond_moyen": 0.1495163433522862,
     "ok": true
   },
   "effectifs": {

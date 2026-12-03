@@ -1,11 +1,11 @@
 {
-  "frozen_at_utc": "2026-11-08T18:03:11Z",
+  "frozen_at_utc": "2026-12-03T15:50:15Z",
   "files": {
     "wbt_pipeline.py": "5c14494ba174de4dfe4332c3eb849ec9359bdabef72c68d7dcd0c181288d6db6",
     "calibrate.py": "fb4306b2a1208d0ea4e3711e18c928e1f36d5a21c698c63a022d53a432ff82ae",
     "blind.py": "dad649e9dfe2e29acb6123f2eee642e84312995b2ca31979c41294b621a39433",
-    "run_wbt.py": "b938b552b1f44b736998a628ef7a5b751c43e8eec50c9240bf6d5f80ef0f6255",
-    "fetch_gaia.py": "63df55c9617ee0e49dcfd7c37e7310a73e51cde0aecfa649f0f399b8a6de53e4",
+    "run_wbt.py": "17e2ef828aaf0b90e9603dce0e9cac65ec1a1bcc4f58807c052b00cb4e278408",
+    "fetch_gaia.py": "e379e8913f80375378007906879702c444c64aaff43d7ccf194abb4b6ab6deeb",
     "epoch_accel.py": "a6ed8cca4f5bfb0fb7f39d9993217f8f1a37fc5eb295c8326feef379706c7fff",
     "contamination.py": "07f6476f5276861ab9cc8b83adcefb401e1a5c427dbf904b55b44818910b62c1",
     "finfer.py": "54c0a3d6c9da2e164a24eadb79d8e698f4eec1883c27edbaa604e6503928086c",
@@ -14,22 +14,23 @@
     "multivers.py": "e7de2e4cec5b97c099f9b10e211d03627eb0f1f8b440b3662c038faf317e624e",
     "validation_contamination/pgrid.npy": "8bb4ebefaf8b581b2f71adcf01ea6141b85380068bd78f25ee5c246262b5b6c0",
     "validation_contamination/pgrid_dr3.npy": "54dff79c0354bc4fbcea00b50818aeb01316527b70fb80f2721e3507989c255c",
-    "config_prereg.json": "a61932ca25399de1551ffa570a804e67c00e8b533b1eccfc75e3481c777d9685",
-    "mocks_dr3.csv": "e4a710a26df1a3eae1b04bd92bf6068fe462bf851666af64744104161757b264",
-    "envelope_dr3.csv": "f5ea286ef2b5258773d813b8cd1a47e907753252d66ea706a0fec150f552de1e",
-    "finfer_dr3.csv": "36e80b11039b273236be48aee97eb29c008baee5038dff64713c594c07e033dc",
-    "K_dr3.pkl": "55e69d77aa466a2c0e3423c337c50bf341c86dacdafdfa2d765cf52f8701b4aa",
-    "sample_dr3.csv": "94139f818d574d0da89c7c4e2b5e1cc571fe534b506fa4297e379547dc979317",
-    "CONTROLS_dr3_aveugle.json": "6cfced73966744fd72bd15928936ce21ffc16326462c277ccc05177eefd0a7a0",
-    "eccfit_dr3.csv": "4c1006e235eb5d706605720808d2961e735374415b8875431b2bedb83e952669",
+    "config_prereg.json": "993b9725c317cd960b2aa864b0d78a0ae54aa0ec3a61d60cbfec7ee044e9b46a",
+    "mocks_dr3.csv": "5468c718fd7f34433871b63bce4d4327b6529cf93278f68baaa95f1b14a86587",
+    "envelope_dr3.csv": "3e6ebfc41d63a291b4a89a2116a28b19171844053918ed773a2084f5ced640e3",
+    "finfer_dr3.csv": "5220a4a92575b6f6b212e48528522623780b8b0b38818d17ae08328387e3091b",
+    "K_dr3.pkl": "2bb62c7e6872a2e3d60ee442c8a912b22bdf7eb0725379cf536f1cbbd5c2caae",
+    "sample_dr3.csv": "98612a78df3865153d93025ff5754bbebf0057ceb1207223179ae63b9980475a",
+    "CONTROLS_dr3_aveugle.json": "99da14f42f743bb2dce279ccb3a6af67c850def94cf7edc924279bb218326014",
+    "eccfit_dr3.csv": "fd0dab6fc9edc1da94312a7abe2265f452e40ca35d3a66c61c3e220dfa6f2a17",
     "eccfit.py": "1b70e28751fb03d9964743538ecf1a6219d555779580c276dac6127dfdd0d463",
-    "joint_dr3.npz": "247ede496c4a56742633dee28bb48b8c47c68398fade1aa5d2af474c785bc5c0",
-    "joint_mocks_dr3.csv": "9636751841e14eb1d1fc397cd21a28420a8c9881597b4257eba1c53268aed7a8",
+    "joint_dr3.npz": "4928e723aef91ec4ad4d81330d8ffc9d78131e050d505614ecb5db61f422e652",
+    "joint_mocks_dr3.csv": "2eb2382e2f23129c8c18fb10f0eaecadb639240b023bf0dc66eb21278e97eef3",
     "jointlik.py": "9e75bb4837749d12feace8398c034b3f8ba4cd1b421543060af6dc0bb1e39295",
+    "ACQUISITION_dr3.json": "baaf46c92fe6b9fc23b6a4487e83d4ccdd1180b7c0bd127e3ea63e9cbc88972c",
     "COMPLETUDE_dr3.json": "eea216f3d50bf016b1fdeacac36e2538793f18653c4251a4b819e14a921f8fdb"
   },
   "arrays": {
     "sample_ids": "bf36fc0dc8109142d3f61c58b96458ad2099e2e2d8daf01f48ed1d0986651bbe"
   },
-  "manifest_sha256": "3c8d707f8427903a9128080266e6ffd6e31e69a886a66578935a7f8dd09832dd"
+  "manifest_sha256": "01202608ddcffbd985c534d117ae4043b8907124a3095f78c5812a679f488584"
 }
