@@ -7,7 +7,7 @@
       "dr3": "gaiadr3",
       "dr4": "gaiadr4"
     },
-    "row_limit": 50000,
+    "row_limit": 20000,
     "plx_min_catalog": 4.5,
     "snr_catalog": 10
   },
