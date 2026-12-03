@@ -1,0 +1,40 @@
+EXERCICE DR4 À BLANC (complet) — dossier C:\Users\Utilisateur\Documents\wbt-gaia-EXERCICE-DR4-20261203-165043 — commit af23c7b — résultats sans valeur physique
+faux catalogue DR4 : 204 tranches (1.5 min)
+--- étape build ---
+    2877863 étoiles, 241942 liens, 100949 paires mutuelles ; crible DR4 étoile : 0.921
+    flags lus dans C:\Users\Utilisateur\Documents\wbt-gaia-EXERCICE-DR4-20261203-165043\EXERCICE_flags_dr4.csv (au lieu de la requête TAP) ; sha256 64a11d4a9093c757
+    flags récupérés pour 57854 sources sur 57854 demandées (0 absentes, 0 incomplètes : non propres) ; paires candidates propres : 0.889
+    build : code 0, 1.4 min
+astrométrie par époque synthétique : 20949 composantes sur 22015, 3189 avec accélération injectée (5.0 min)
+--- étape epoch ---
+    crible par époques : téléchargement pour 22015 composantes (≈ 3.3 Go en RAW)
+    crible par époques : 22015 composantes candidates, 20949 avec données, 3228 signalées ; paires candidates : propre 0.646, signalé 0.273, manquant 0.081
+    epoch : code 0, 12.1 min
+--- étape blind ---
+    test conjoint (3520 s, 5000 simulations par scénario) : Λ moyen ± σ mond/central +5.2 ± 4.3, mond/pire_mond_f0 +0.6 ± 4.0, mond/pire_mond_f_haut +1.1 ± 3.6, newton/central -3.7 ± 3.8, newton/pire_newt
+    contrôles avant levée : permutation OK ; injection OK ; effectifs ÉCHEC ; f_in_comparaison OK ; ordonnée HR calculée b = 1.8607
+    blind terminé : marqueur de complétude écrit
+    blind : code 0, 211.7 min
+--- étape freeze ---
+    gel enregistré : 2026-12-03T19:42:45Z manifeste caf8e986483ab30e
+    freeze : code 0, 0.2 min
+--- étape unblind ---
+      }
+     }
+    }
+    unblind : code 0, 0.1 min
+--- étape multiverse ---
+    multivers : 3744 spécifications ; S médian +0.109 ; part S > +0,075 : 0.67 (descriptif, pas une probabilité ; détail par axe : multiverse_dr4_par_axe.csv)
+    multiverse : code 0, 0.6 min
+  OK  crible par époques appliqué
+  OK  flags lus depuis le fichier
+  OK  f_in mesuré avec le drapeau DR4
+  OK  comparaison f_in époques/RUWE faite
+  OK  mode complet (pas de mode rapide)
+  OK  marqueur de complétude écrit
+  OK  gel et levée
+  OK  test conjoint calculé
+  OK  multivers DR4 (crible et époques inclus)
+  OK  provenance complète (catalogue, drapeaux, époques)
+  OK  complétude des calibrations consignée et gelée
+  OK  sources de données consignées et gelées
