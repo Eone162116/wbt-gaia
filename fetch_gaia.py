@@ -4,14 +4,37 @@
   est automatiquement coupée en deux, récursivement.
 - Relançable : les tranches déjà présentes sont sautées. Parallélisable : M=3 R=0|1|2.
 - fetch_extra() : récupère une table annexe (ex. all_source_flags) pour une liste de source_id seulement.
+- v0.9.18 : accès authentifié facultatif (WBT_TAP_USER), parce que la file « anonymous » de l'archive ESA, commune à tous
+  les accès anonymes (50 jobs), est restée saturée après l'ouverture de DR4 (HTTP 429 du 02/12 17:01 au 03/12 08:08).
+  Mêmes requêtes, même serveur, mêmes contrôles de complétude ; seule change l'identité qui interroge.
 Usage : python fetch_gaia.py [dr3|dr4]"""
-import json, os, sys, time, requests, numpy as np, pandas as pd
+import getpass, json, os, sys, time, requests, numpy as np, pandas as pd
 
 CFG = json.load(open(os.path.join(os.path.dirname(__file__) or ".", "config_prereg.json"), encoding="utf-8"))
 TAP_URL = os.environ.get("WBT_TAP_URL", CFG["tap"]["url"])   # v0.9.6 : plan B, miroir officiel si l'archive ESA est saturée
+AUTH = bool(os.environ.get("WBT_TAP_USER"))                  # v0.9.18 : accès authentifié (consigné dans ACQUISITION)
+_S = None
+
+def _session():
+    """v0.9.18 : session HTTP du TAP, ouverte une fois par processus. Anonyme par défaut. Si WBT_TAP_USER est défini,
+    connexion au compte enregistré de l'archive : mot de passe lu dans WBT_TAP_PASSWORD, sinon saisi en masqué.
+    Seul le cookie de session est gardé ; le mot de passe n'est ni affiché, ni consigné, ni écrit sur le disque."""
+    global _S
+    if _S is None:
+        s = requests.Session()
+        if AUTH:
+            user = os.environ["WBT_TAP_USER"]
+            pwd = os.environ.get("WBT_TAP_PASSWORD") or getpass.getpass(f"mot de passe de l'archive pour {user} : ")
+            url = TAP_URL.rsplit("/tap/", 1)[0] + "/login"
+            r = s.post(url, data=dict(username=user, password=pwd), timeout=120); pwd = None
+            if r.status_code != 200 or not s.cookies:
+                raise SystemExit(f"ARRÊT : connexion au TAP refusée (HTTP {r.status_code}) sur {url}. Vérifier WBT_TAP_USER et le mot de passe.")
+            print(f"accès TAP authentifié : {user} sur {url}", flush=True)
+        _S = s
+    return _S
 
 def _sync(query, timeout=600):
-    r = requests.post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=query), timeout=timeout)
+    r = _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=query), timeout=timeout)
     if r.status_code != 200 or not r.content.startswith(b"source_id"):
         raise RuntimeError(f"TAP {r.status_code}: {r.content[:300]!r}")
     return r.content
@@ -25,7 +48,7 @@ def server_count(release):
     sch = CFG["tap"]["schema"][release]; t = CFG["tap"]
     q = (f"SELECT COUNT(*) AS n FROM {sch}.gaia_source WHERE parallax > {t['plx_min_catalog']} "
          f"AND parallax_over_error > {t['snr_catalog']}")
-    r = requests.post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300)
+    r = _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300)
     return int(r.text.strip().splitlines()[-1])
 
 def slice_count(release, lo, hi):
@@ -33,7 +56,7 @@ def slice_count(release, lo, hi):
     sch = CFG["tap"]["schema"][release]
     q = (f"SELECT COUNT(*) AS n FROM {sch}.gaia_source WHERE parallax >= {lo:.6f} AND parallax < {hi:.6f} "
          f"AND parallax_over_error > {CFG['tap']['snr_catalog']}")
-    r = requests.post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300)
+    r = _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300)
     return int(r.text.strip().splitlines()[-1])
 
 def fetch_range(release, lo, hi, outdir, depth=0):
