@@ -7,6 +7,8 @@
 - v0.9.18 : accès authentifié facultatif (WBT_TAP_USER), parce que la file « anonymous » de l'archive ESA, commune à tous
   les accès anonymes (50 jobs), est restée saturée après l'ouverture de DR4 (HTTP 429 du 02/12 17:01 au 03/12 08:08).
   Mêmes requêtes, même serveur, mêmes contrôles de complétude ; seule change l'identité qui interroge.
+- v0.9.19 : requêtes de données asynchrones facultatives (WBT_TAP_ASYNC=1, compte enregistré requis), parce que le TAP
+  synchrone coupe les requêtes DR4 après environ 60 s. Mêmes requêtes ADQL, mêmes contrôles ; comptages inchangés.
 Usage : python fetch_gaia.py [dr3|dr4]"""
 import getpass, json, os, sys, time, requests, numpy as np, pandas as pd
 
@@ -33,7 +35,42 @@ def _session():
         _S = s
     return _S
 
+ASYNC = os.environ.get("WBT_TAP_ASYNC") == "1"              # v0.9.19 : requêtes de données en mode asynchrone (UWS)
+if ASYNC and not AUTH:
+    raise SystemExit("ARRÊT : WBT_TAP_ASYNC=1 exige un compte enregistré (WBT_TAP_USER).")
+
+def _async(query, timeout=3600, poll=5):
+    """v0.9.19 : requête TAP asynchrone (UWS) pour le compte connecté. Le TAP synchrone de l'archive ESA coupe les
+    requêtes DR4 après environ 60 s (HTTP 408 « Job timeout/aborted », ou réponse tronquée à 8192·k + 1 lignes), même
+    pour 2 363 lignes (mesure du 04/12) ; en asynchrone, 68 182 lignes sont arrivées complètes en 246 s. Le job est
+    créé en PHASE=RUN, suivi jusqu'à COMPLETED, son résultat lu, puis supprimé dans tous les cas (quota du compte)."""
+    s = _session(); url = TAP_URL.rsplit("/", 1)[0] + "/async"
+    r = s.post(url, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", PHASE="RUN", QUERY=query),
+               allow_redirects=False, timeout=120)
+    job = r.headers.get("Location")
+    if r.status_code not in (200, 303) or not job:
+        raise RuntimeError(f"TAP async {r.status_code}: {r.content[:300]!r}")
+    try:
+        t, ph = time.time(), ""
+        while time.time() - t < timeout:
+            ph = s.get(job + "/phase", timeout=60).text.strip()
+            if ph in ("COMPLETED", "ERROR", "ABORTED"): break
+            time.sleep(poll)
+        if ph != "COMPLETED":
+            err = s.get(job + "/error", timeout=60).content[:300] if ph == "ERROR" else b""
+            raise RuntimeError(f"TAP async : phase {ph or 'inconnue'} après {time.time() - t:.0f} s {err!r}")
+        return s.get(job + "/results/result", timeout=600).content
+    finally:
+        try: s.post(job, data=dict(ACTION="DELETE"), allow_redirects=False, timeout=60)
+        except Exception: pass
+
 def _sync(query, timeout=600):
+    """Requête de données. v0.9.19 : passe par _async si WBT_TAP_ASYNC=1 ; même contrôle du contenu dans les deux cas.
+    Les comptages (server_count, slice_count) restent synchrones."""
+    if ASYNC:
+        content = _async(query)
+        if not content.startswith(b"source_id"): raise RuntimeError(f"TAP async : contenu inattendu {content[:300]!r}")
+        return content
     r = _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=query), timeout=timeout)
     if r.status_code != 200 or not r.content.startswith(b"source_id"):
         raise RuntimeError(f"TAP {r.status_code}: {r.content[:300]!r}")

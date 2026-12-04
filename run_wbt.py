@@ -40,7 +40,7 @@ def primary_selection(K):
 if STAGE in ("fetch", "all"):
     import fetch_gaia as fg
     fg.fetch_catalog(REL); ok = fg.check_complete(REL); log("catalogue complet :", ok, "; serveur TAP :", fg.TAP_URL)
-    acq.record(REL, "catalogue", serveur=fg.TAP_URL, acces="authentifié" if fg.AUTH else "anonyme", schema=CFG["tap"]["schema"][REL], complet=bool(ok),
+    acq.record(REL, "catalogue", serveur=fg.TAP_URL, acces="authentifié" if fg.AUTH else "anonyme", mode="asynchrone" if fg.ASYNC else "synchrone", schema=CFG["tap"]["schema"][REL], complet=bool(ok),
                n_serveur=fg.server_count(REL), colonnes=fg.columns(REL), snr_min=CFG["tap"]["snr_catalog"],
                requete=f"SELECT <colonnes> FROM {CFG['tap']['schema'][REL]}.gaia_source WHERE parallax >= <lo> AND parallax < <hi> "
                        f"AND parallax_over_error > {CFG['tap']['snr_catalog']}",
@@ -70,7 +70,7 @@ if STAGE in ("build", "all"):
             if len(miss) > fmax*nd:                # règle fixée avant les données, indépendante des vitesses
                 raise SystemExit(f"ARRÊT : {len(miss)} drapeaux absents sur {nd} ({len(miss)/nd:.2%} > {fmax:.1%}) après deux requêtes. "
                                  "Plan B : télécharger all_source_flags pour ces sources et relancer build avec WBT_FLAGS_FILE.")
-            src = dict(source="TAP", serveur=fg.TAP_URL, acces="authentifié" if fg.AUTH else "anonyme", table=CFG["flags_table"]["table"], absents_max=fmax)
+            src = dict(source="TAP", serveur=fg.TAP_URL, acces="authentifié" if fg.AUTH else "anonyme", mode="asynchrone" if fg.ASYNC else "synchrone", table=CFG["flags_table"]["table"], absents_max=fmax)
         ok = acq.flags_ok(F)                      # v0.9.7 : drapeau inconnu (vide, NaN) = non propre
         n_inc = int(F[list(acq.FLAG_COLS)].isna().any(axis=1).sum()); n_abs = nd - int(F.index.isin(np.unique(ids)).sum())
         K["flags_ok"] = ok.reindex(K.sid1).fillna(False).values & ok.reindex(K.sid2).fillna(False).values
