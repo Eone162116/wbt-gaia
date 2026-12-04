@@ -1,8 +1,9 @@
 {
   "catalogue": {
-    "date_utc": "2026-12-03T10:17:56Z",
+    "date_utc": "2026-12-04T08:25:07Z",
     "serveur": "https://gea.esac.esa.int/tap-server/tap/sync",
     "acces": "authentifié",
+    "mode": "asynchrone",
     "schema": "gaiadr3",
     "complet": true,
     "n_serveur": 2877863,
@@ -30,1022 +31,2074 @@
       {
         "fichier": "dr3_10.025718_10.230381.csv",
         "octets": 3964628,
-        "sha256": "8c4e62e72b4dc4f4a7528403fdb6bd1a2ccab72909c53960e06136a205e97f35"
+        "sha256": "6e453d0f0538390e6eff2fc754e81997a32272e2a4dada14bac8d27898f5d47c"
       },
       {
         "fichier": "dr3_10.230381_10.339223.csv",
         "octets": 1981786,
-        "sha256": "e4cb49edf57446cb9bfda9801b86bf0746f116e73dfb70aa3f084aa8d4d98f01"
+        "sha256": "47e90e11a6796cabd85db8dd86a3e740eadbac5650b79ef607b2e1ffcc4ef4ae"
       },
       {
         "fichier": "dr3_10.339223_10.452850.csv",
         "octets": 2042952,
-        "sha256": "d511060d08a3ed7c22287264de783c03dc11c5f0779dd57705f6321188475c65"
+        "sha256": "176373c90433a7382df4c330c2af9872ccf259c0dbc38f1f7fe5ff9a8d7c9c10"
       },
       {
         "fichier": "dr3_10.452850_10.571642.csv",
         "octets": 2006063,
-        "sha256": "3de5d41bbebaffdc235fbb22a90fa4ceb5e5be1b8f9e7e700b38c7d4da0314a5"
+        "sha256": "998c824b17af268365072a8bb32c8576f473ebafcaa55b0dbf6ab344485551c7"
       },
       {
         "fichier": "dr3_10.571642_10.696026.csv",
         "octets": 2046700,
-        "sha256": "31a52870f7dfa5fa9b449ab0c8cb335b559d6e4e6f0fbf456d8962c257c114fc"
+        "sha256": "7d2d0089d85013eb49c918112e1043f5d1c70a4de5005902575de54ef53b6926"
       },
       {
         "fichier": "dr3_10.696026_10.826478.csv",
         "octets": 2035784,
-        "sha256": "8f249af189942ad66fe3685e89121d6a538db8d614bde1bf9d955e1282b70746"
+        "sha256": "13f00d56af3240e69ec0452736f6b646fd0665c7c0771c90ecb7a409d8a0b6a4"
       },
       {
         "fichier": "dr3_10.826478_10.963537.csv",
         "octets": 2065123,
-        "sha256": "e55b18c6c0d8fb12e7ef56fbe509152b43cc6d58ab70320c32a8a672aef9059b"
+        "sha256": "732c8c14f2f94f6f05a061956342cfad9faa7a231b759fe8e722e6b2187eb3c3"
       },
       {
         "fichier": "dr3_10.963537_11.107810.csv",
         "octets": 2095806,
-        "sha256": "15474593a7d21193d90b408774f5934d2327175065b2d4b29d568b5cf3a650d6"
+        "sha256": "54f32787840af05bfd273abc0f74acbbee405dfb528d1e44fb17b39ea276fa15"
       },
       {
         "fichier": "dr3_11.107810_11.259991.csv",
         "octets": 2074524,
-        "sha256": "026c078ad8f503619893e4ca0e19652e62ea53be97c2e510740bd4956f74bc46"
+        "sha256": "fc8cae26341f9260b055ad2545ceed12a929cab023baa213d02ef05e846c713a"
       },
       {
         "fichier": "dr3_11.259991_11.420870.csv",
         "octets": 2075571,
-        "sha256": "928cfb8975487106fbe3bf8d74592fdc98a329e273d12614ad69d2cf54f8a3bb"
+        "sha256": "9d678786f9b92a038c651891ec55aaf6a938d9863bec158cde0f4d0f7c17ca6d"
       },
       {
         "fichier": "dr3_11.420870_11.591356.csv",
         "octets": 2086440,
-        "sha256": "c93f7ddb9e3b72e8a396b278a42a8ead28b9138d816ae4fecf7df1944067f519"
+        "sha256": "c9a74fcf19d88959bd984e7b6eec449e7deba331fc047ab44acedc208c6a4e8b"
       },
       {
         "fichier": "dr3_11.591356_11.772500.csv",
         "octets": 2115360,
-        "sha256": "dd4b37a5af266215bebc5de56e5d9d9245fb27aa6c6902d8c5c341e3b164d730"
+        "sha256": "ca4f4db1ec158f72185aac3d7e7dd546f6afa95352e03a3e2ae1a016012424f1"
       },
       {
         "fichier": "dr3_11.772500_11.965526.csv",
         "octets": 2149954,
-        "sha256": "cbf3d786a4a9af081d3a93c4347d958ffa92ed3079f03ba21ce0f664835248e2"
+        "sha256": "dff4c702316d327404e2e902839e8d433c36d76db0cf7ebced3c2142d19e29b3"
       },
       {
         "fichier": "dr3_11.965526_12.171869.csv",
         "octets": 2124001,
-        "sha256": "a4aef065fe596cbde24a835dc953ccc40070605571e5050adbfc20d5d88b17a8"
+        "sha256": "7fd2b111fdc51a87be2301bdc49c91d0b54b317026ffc0315f1930c409b17186"
       },
       {
         "fichier": "dr3_12.171869_12.393224.csv",
         "octets": 2143419,
-        "sha256": "c17d19e443abde21beec1f07d9c116099e8089d25342ec683616e48d4014d045"
+        "sha256": "da10b3d519b5a593cbd50bc170320a796ab5c108382d01f76acc36cf6e6d5a03"
       },
       {
         "fichier": "dr3_12.393224_12.631613.csv",
         "octets": 2178987,
-        "sha256": "1a241212721f9d5bba7c3a21198b4980ae8979ce17af033c6eda0f83d5cb63a1"
+        "sha256": "e942dea4abdec892c706d78d236eb0078c42e71b7d7b1e0905c35ab3afc50319"
       },
       {
         "fichier": "dr3_12.631613_12.889472.csv",
         "octets": 2188022,
-        "sha256": "139969d270f8e544dcec6729ce41216bce675b34f5216039f7d24814e588136f"
+        "sha256": "8111ee2a0a3f47fa0a0bcfb7c81177d591997af4b4d316ce49cc573fe0650c45"
       },
       {
         "fichier": "dr3_12.889472_13.169766.csv",
         "octets": 2182109,
-        "sha256": "ecbcc128abc0d61b342cc21b5dd288439d93714762093852b37956c6d11de186"
+        "sha256": "f0d4126655b63e17e35f56306eceebf6ab352886047a53d71e7ac2945abfd60f"
       },
       {
         "fichier": "dr3_13.169766_13.476148.csv",
         "octets": 2268486,
-        "sha256": "34af915d818ef95c12cdb3fe7bc030ded9f66fd735a6a1b8632fff79daa75a0b"
+        "sha256": "8eeac2f8fd366c91076a173c859ef7ffe6e75dd4eac65e89cc87357de82c9da3"
       },
       {
         "fichier": "dr3_13.476148_13.813191.csv",
         "octets": 2256452,
-        "sha256": "871487827ef4ad66117732bd289ceaaf5b696e940bda367c95649478c97b027c"
+        "sha256": "0e059b707aeb44c156bf8f3cef6728c58dd2dfed26d5b3102aed7e3b44254b2f"
       },
       {
         "fichier": "dr3_13.813191_14.186700.csv",
         "octets": 2255264,
-        "sha256": "2bf8887d740b035cbc5b8dd86e91fa414ef384d7e41d8d7485169e8b9a4c7536"
+        "sha256": "401b2caf2b1cdef7b31113b79f73f12baec1ddef57d114c7a465aaaf0bdad231"
       },
       {
         "fichier": "dr3_14.186700_14.604193.csv",
         "octets": 2260095,
-        "sha256": "d926b64bc896febd1dae42126b586fb21d4a8e922347d238f5a1d54254a38ae0"
+        "sha256": "6533fba201a39ac29c19f402b615c8665a475bf8fe19cc9dfee45ca6d7df21d6"
       },
       {
         "fichier": "dr3_14.604193_15.075618.csv",
         "octets": 2290190,
-        "sha256": "a3d35c3478c4c113e3865ddfc6c66126b87f2bc7762cdceb8c31173b6d1a9298"
+        "sha256": "c0291be916936231bcb371501112d410600186a5ce241fcd93f07b89b8c6cf72"
       },
       {
         "fichier": "dr3_15.075618_15.614484.csv",
         "octets": 2308677,
-        "sha256": "dd4aef55de4c5314c1e37e60bf65721e243f4af36ae2be0bda69c0d3646f9881"
+        "sha256": "2dc6d60858c63ca98d84e8d531a19fd017ac392c98a5f395ae249e17b1d961b5"
       },
       {
         "fichier": "dr3_15.614484_16.239717.csv",
         "octets": 2308562,
-        "sha256": "83b697f59350558129da4d9f75441515e739840868e27f1678a80ee03c0c5bb1"
+        "sha256": "2797237f478318fddac26616fc83d8fe61ba528ada937ec006fc03800aa363a5"
       },
       {
         "fichier": "dr3_16.239717_16.978883.csv",
         "octets": 2303304,
-        "sha256": "a7b17bf3e8221b2b8c1c9a3d3f3de32ad2081eedfde37686c8a79cd16dc17877"
+        "sha256": "485fb2d9c60abb1a5c4929eddf707b01a77427d4414cc75533e4a580519c16f4"
       },
       {
         "fichier": "dr3_16.978883_17.874122.csv",
         "octets": 2339732,
-        "sha256": "8176abc657d2aab51f149eb7c01149e8fb4c799945cfe915fedd9ccf273763c7"
+        "sha256": "98d71a3640db26a60518f4f038fe25d5f676830fa61c1ead0b2ceaf2e171dccd"
       },
       {
         "fichier": "dr3_17.874122_18.994089.csv",
         "octets": 2367225,
-        "sha256": "df7a1cf6f38e3879169689b82e37afddece0b9f0b770c21a8d0d81e36237fb46"
+        "sha256": "d77e2c4f2ebfea456ed13c47ebe5f70914d3fd1176778fc72edc740e8cdc90ea"
       },
       {
         "fichier": "dr3_18.994089_20.460762.csv",
         "octets": 2413002,
-        "sha256": "5bb1abbbd0334168a27a4c231ed5df5459119a928bc8b02a1a801fb1647f8bea"
+        "sha256": "c74c04b4557fa7abf319915e53ed58e630f1c5eb2f4d5eb8fbec0e3544118c84"
       },
       {
         "fichier": "dr3_20.460762_22.519982.csv",
         "octets": 2430709,
-        "sha256": "641e8239c3b00a16fe9eb7e2bbf945c9029a07b288a59e398ae2642793c53943"
+        "sha256": "faa81cc2146d95dc132f88f85c9b61b80e173f38de6720c47d246540d6e0cd10"
       },
       {
         "fichier": "dr3_22.519982_25.778944.csv",
         "octets": 2397436,
-        "sha256": "c44fcc786204562fa879ee0e0ec16bde0a28422a82c15d89a18cf030b5ff2ff8"
+        "sha256": "a2df24b7aa7f36dab99e7a67dedbfa41497c4f47e94f00e1b599457b868fc507"
       },
       {
         "fichier": "dr3_25.778944_32.479435.csv",
         "octets": 2281393,
-        "sha256": "e7f893489a605f362a235b7340afefe61e903ba79f78c368136ba7000fa31201"
+        "sha256": "e2cf97f8e57c5b58be1b72f17d99a8485e2ed83cbd890ee03f8f1eab59a799b5"
       },
       {
         "fichier": "dr3_32.479435_1000000.000000.csv",
         "octets": 2079285,
-        "sha256": "51293c874b859e045457a50921a12d068372bd74ca8b243e5a5d57eaa49561c3"
+        "sha256": "7fc6c8079b10d9b5f6e51f831cb6af1f64bafa7edbc21ba45740005960b660a0"
       },
       {
         "fichier": "dr3_4.500000_4.508007.csv",
         "octets": 2399071,
-        "sha256": "52d30f6814dc2e14e5c98ad610ea7bc87314a0c7baa3dbb5b3c10cf47a6b19be"
+        "sha256": "30edd3d8403338b4456a53f572842711c5a113ed83ff53befe463ab717676006"
       },
       {
         "fichier": "dr3_4.508007_4.516072.csv",
         "octets": 2397766,
-        "sha256": "c76889c9897dd4b559784e305e4878f66574ab25ef3623dbee293fe347a5104b"
+        "sha256": "aa78e153bffb573cc4c44b0a062ed82447469412daf59cffaf2c5edf1554f964"
       },
       {
         "fichier": "dr3_4.516072_4.524194.csv",
         "octets": 2400833,
-        "sha256": "a29ec9334cf4221009da52609c1a866b677c2d200c59d6fd9aa7cda8c8ed7949"
+        "sha256": "e114d0f83d258e7d39295bbab9a80eccc2c0ac5e0c25a77359ca1c6035a22435"
       },
       {
         "fichier": "dr3_4.524194_4.532375.csv",
         "octets": 2375631,
-        "sha256": "c70b6e01fff90d385e1dfb0c7de57c1f430eaa2c461c585fd525974d15441e1a"
+        "sha256": "22cba081e081b964ed9138d248d6ab05e85227aa5f42a4415fed5a90e02164ab"
       },
       {
         "fichier": "dr3_4.532375_4.540616.csv",
         "octets": 2427820,
-        "sha256": "a26f40e7a0d4a57811672e38ded1d844255c074698545d43e80bcee8ea88e1a5"
+        "sha256": "7807886e6c2d24ccf813322ba73b18cc724b7c8cf68537064210688592645301"
       },
       {
         "fichier": "dr3_4.540616_4.548917.csv",
         "octets": 2436036,
-        "sha256": "5ccc0667f6b87d35bf1e1415aef46e106d83b33c6cc23e490e05578e384f85cb"
+        "sha256": "a5841491ecd37f86cd11331fc3231a6a9733b10b17fffabef84aac363c63f469"
       },
       {
         "fichier": "dr3_4.548917_4.557279.csv",
         "octets": 2412919,
-        "sha256": "8eda068c9dc688d194c21ab27f16c3512eb78626e9dd6f4cffaddd9199fbecd8"
+        "sha256": "026a3dd36522416b23fd69de5c5cd5756c7bc0f20e7e6a0d8881d8429bbc0cab"
       },
       {
         "fichier": "dr3_4.557279_4.565703.csv",
         "octets": 2430064,
-        "sha256": "c9d14afdd7360e13bcf76bc3b1f1660eceab24ef21e874bca972ddfdecb8f6d9"
+        "sha256": "eed03bef7425bd3c561b1d01f9fe139fae9cb5cc61a5d724da2ec3be76dce622"
       },
       {
         "fichier": "dr3_4.565703_4.574189.csv",
         "octets": 2449951,
-        "sha256": "5480b630ffd5391c2c5f717c9dfba23a8e3b28664a947463db43266b3277dab1"
+        "sha256": "19b5728957c678316210c0c7d362c8b6e198e546f2063501521fb936c8df057f"
       },
       {
         "fichier": "dr3_4.574189_4.582739.csv",
         "octets": 2425291,
-        "sha256": "4c4048a07eb28f68a7a0cc106a49b16eeb1e2007f5129212bedc5b143b1231c4"
+        "sha256": "7ebab6f21f8b047db8a59851a0f4bf3f908cb0b73b44799b726d106cecb91b6e"
       },
       {
         "fichier": "dr3_4.582739_4.591353.csv",
         "octets": 2461041,
-        "sha256": "b3f844ae8dcdc5f68ffb0b97aa73aeae408501b952c5032890638a61a925e3a5"
+        "sha256": "5c64e8872a95586e1b0cf6a5e8079ceec79568d98a1501e29026b88479e63348"
       },
       {
         "fichier": "dr3_4.591353_4.600033.csv",
         "octets": 2410170,
-        "sha256": "7e2b909c4085f9f209024da17839024ef83e7ac0f914283385bd77669c70bc12"
+        "sha256": "4ac81535f2770a451f21670b0c508ef1998920e39aaa4f8928117141bec6aae7"
       },
       {
         "fichier": "dr3_4.600033_4.608778.csv",
         "octets": 2436264,
-        "sha256": "a43b26f5484a5d3bd0720ec8b72d07ddc10b425e55dc1b53f3c24035ec801cdb"
+        "sha256": "571bf2359555277a8e6f3fbd7b232a815aa9c5a517f1ff2297ce8af5ef233bc3"
       },
       {
         "fichier": "dr3_4.608778_4.617590.csv",
         "octets": 2427569,
-        "sha256": "4ca204bc1e91478201582e0408ad2ef711a3f22a0d5acfe09d521d8959db52e1"
+        "sha256": "0970e7b92fa66c75b9e99bcd99ba28b7def9211f1a60e70b5bd7d905f376103b"
       },
       {
         "fichier": "dr3_4.617590_4.626470.csv",
         "octets": 2458473,
-        "sha256": "ed697a059f1f37f3f235a37f7bb097760312ba60ced23bc93163c8a78e611e30"
+        "sha256": "9a0047c6cce9064fbd51ed32317ca1b70be741722f0499c6086d5b053698b838"
       },
       {
         "fichier": "dr3_4.626470_4.635419.csv",
         "octets": 2473985,
-        "sha256": "f126f93dba47d880b605b09328fe932c4f24b41857b6accb2f44e9d0f2eeecec"
+        "sha256": "773a3934418cd0c25f30befb451d7e580135ac934cbe4954942ab3cb35d01f0a"
       },
       {
         "fichier": "dr3_4.635419_4.644437.csv",
         "octets": 2461676,
-        "sha256": "2dd4aa56af42a8d79e089bb9795e2e7bf67b8cc404a5fd765b796164aed7ee4d"
+        "sha256": "61c4337f4cd5ebea5f465ca038f85ea81fee045225fe7e0c0724a347d264cdda"
       },
       {
         "fichier": "dr3_4.644437_4.653526.csv",
         "octets": 2440264,
-        "sha256": "fbbd06144d75f18029abdb0f1643b553f2051a0f3bd95dee983b884cdd5fbcce"
+        "sha256": "ad86642426636bf91f15a3e15fe0fd7cea54c9dbd29109867792dbb3eb4a9486"
       },
       {
         "fichier": "dr3_4.653526_4.662687.csv",
         "octets": 2472821,
-        "sha256": "272e1d2f7738445a3f96eb0b150c00c94317ade3426bcc6078a77cb5fbb47aa2"
+        "sha256": "e28adbe90f8984dd9d53ae190c8f330b28300429dde0116f996b1b340de89a71"
       },
       {
         "fichier": "dr3_4.662687_4.671920.csv",
         "octets": 2431324,
-        "sha256": "37082d76076b6deed2ef71b2c5b5740135188297577173c96255bf17d7f36483"
+        "sha256": "bc06dbba866e85f71f6f429dc100d9e8160b88cbd3289bd5f15415dc25880dd0"
       },
       {
         "fichier": "dr3_4.671920_4.681226.csv",
         "octets": 2487361,
-        "sha256": "85229244deb9ee00f5b8e8648c1d51ca6391f9a88092379786eefbfb4ffcb94f"
+        "sha256": "7e2b3e8cef31944b5e11c979c0eb5283ad189132134cefc1cbe848d3fd91fcb3"
       },
       {
         "fichier": "dr3_4.681226_4.690608.csv",
         "octets": 2494587,
-        "sha256": "8f7a0a3147ab878d165185a579bd40453d4ff50c1d9772f55a56454bd72193c3"
+        "sha256": "e70a0331fbd38f25b10cc0c33bc93d928ba7a2419f147e03b5239091b739e35a"
       },
       {
         "fichier": "dr3_4.690608_4.700064.csv",
         "octets": 2492061,
-        "sha256": "91c2e180fdef02c1319330ea739ec852a63e08d557a0308ece7afd61e6bc10b9"
+        "sha256": "24d831c75bc0cf04f8649de143c33cc4b7c2c452bfa119c91aa933a2d1fa1c3e"
       },
       {
         "fichier": "dr3_4.700064_4.709598.csv",
         "octets": 2519451,
-        "sha256": "03e90890c9cc3fb22b49b5574564115ddddbc921f07fe33f986e8a22f5f34f62"
+        "sha256": "2aa5aba48c9ae613daf15f62a34bbdf0c6d4926ea639fef82d9d769d59d8f7cd"
       },
       {
         "fichier": "dr3_4.709598_4.719210.csv",
         "octets": 2471350,
-        "sha256": "7dd00155f56ebe8216d00fc9a86073670e1e611ad023da5b0d806371fb35344e"
+        "sha256": "8acd208d93058e62ec786d9e422d8b5676c137a75a53bc0ecdcd533430687f43"
       },
       {
         "fichier": "dr3_4.719210_4.728900.csv",
         "octets": 2480715,
-        "sha256": "6e76f673fdf80ff9d3259194cc761bc7fbc68ca23d2ce5380aadfefb5a8cb3aa"
+        "sha256": "dcc4f3e8404da4e73f44b478f865126f8a76d6a2b44101fc2d03a23b5b0e4487"
       },
       {
         "fichier": "dr3_4.728900_4.738670.csv",
         "octets": 2483928,
-        "sha256": "e3cc9815eeb63067688c72cd0b8831dcb0461a55c7cdcdfb8dba95d826278c3b"
+        "sha256": "a06c7e6854467c9842739b34c5c64117dfde83139ab2ad4c171ffd73ff76044c"
       },
       {
         "fichier": "dr3_4.738670_4.748522.csv",
         "octets": 2537865,
-        "sha256": "ec83533d2e6c47fed5ab4be06c527cf69830f1e65284a29a13630fdb04fa4d2f"
+        "sha256": "48c99c1ca77aac32397460d5ab357c6ffdd6d23053206d799fc718c71adf93c1"
       },
       {
         "fichier": "dr3_4.748522_4.758456.csv",
         "octets": 2495323,
-        "sha256": "34eb499d52bc71e7f6a944ea45b1c5e2267adf9ffbe302a3ba291bfd751af7e6"
+        "sha256": "2b4ab09730547c307847306e327932da3ad67a1f6439cd7540bd0ed73e2387b0"
       },
       {
         "fichier": "dr3_4.758456_4.768474.csv",
         "octets": 2476015,
-        "sha256": "5942c7a4c39187b3bcb8f083ca249b28ad05165ff1568046f44f6398b2b9a7e4"
+        "sha256": "46c74cccfe91453b7d5f1a7de08e6b72604e4edf5b5838bede6b9701ae13504c"
       },
       {
         "fichier": "dr3_4.768474_4.778577.csv",
         "octets": 2509858,
-        "sha256": "08173d0407ba4db621f13d47a7479787bc9ee0beb64071e75baa05cb0054b8cc"
+        "sha256": "3208713b6d219d8767d61ef59173ee41828e2527d0e22459aa0db151fee875ca"
       },
       {
         "fichier": "dr3_4.778577_4.788766.csv",
         "octets": 2510272,
-        "sha256": "5960396b8342740316fa1f1a754c576a5d2dbb4dfaeaf158aed3bffaf757de50"
+        "sha256": "a3ec13c791493acd1748148d90aafaf93c0f414b9b87de7cd7129959ce6f1fb0"
       },
       {
         "fichier": "dr3_4.788766_4.799042.csv",
         "octets": 2498951,
-        "sha256": "5e188f4e171b1c34a062af18fa0c1cffe724414726d12cb4c98952ff39295086"
+        "sha256": "bd5815f18f66913ec8846bdddbbfc9670b5e9676017d7d91041cef818bbafaf2"
       },
       {
         "fichier": "dr3_4.799042_4.809407.csv",
         "octets": 2571623,
-        "sha256": "df1501d40dfbc52eecdd5fef2dfadda921d312d636e12d335bb92a1bb2258080"
+        "sha256": "974cb15cd7b49d84cb90791a4fa6b66c7854b7c441bb602d930ee7dff90e8ee7"
       },
       {
         "fichier": "dr3_4.809407_4.819863.csv",
         "octets": 2544852,
-        "sha256": "f7382726189b608e8c7e6532fa93f4ae283ff2b388f5d2a91d2161159dd265d6"
+        "sha256": "84b7dfc53495e6abdd8362777d9d9c6b70f761174b28938177bd95cc9e506211"
       },
       {
         "fichier": "dr3_4.819863_4.830409.csv",
         "octets": 2568832,
-        "sha256": "02cb9fbbb98f4a313dbdcfd8429c36530c2f9ea653c112339cbc4607f5618175"
+        "sha256": "e867e8d47d17768848cbf9f99464668213d62f8f249b1f61ebdafda7477385b6"
       },
       {
         "fichier": "dr3_4.830409_4.841049.csv",
         "octets": 2572723,
-        "sha256": "4f026aa79d0a49ca51d9f913f48ddc35d4d75edf5278bd4f566f729bf88ce599"
+        "sha256": "85d5e3a663da468e0b9edd6b36a67471147bb0b605a4949ff3ef2bc4d5616d7e"
       },
       {
         "fichier": "dr3_4.841049_4.851783.csv",
         "octets": 2534079,
-        "sha256": "3ddb7936dec1909fe4a2a208a274bfab3b6fbe6a275c37b2ce82bc0f88cc14cf"
+        "sha256": "51c5a501a6d05761a00193ba38a3f1c9245fe7f505d226b6d0fcfbbc18f501a7"
       },
       {
         "fichier": "dr3_4.851783_4.862613.csv",
         "octets": 2564125,
-        "sha256": "3ab6b3c2fd14d03019a2390179a57610900b13faa2a61feb872efd59c52c79a9"
+        "sha256": "860f51ac4b2e95f7fcf612b5f367ad1f8ac727f4c62900ce26540b9b9f71cb0c"
       },
       {
         "fichier": "dr3_4.862613_4.873540.csv",
         "octets": 2560333,
-        "sha256": "8a4fd4cf86717d2114706719374cbfe91c393f929b49e680586068c7890e482e"
+        "sha256": "3d891618b119c2abed7742d91ab43c8a7e62826722ab6f85834f4179a65ac216"
       },
       {
         "fichier": "dr3_4.873540_4.884566.csv",
         "octets": 2561217,
-        "sha256": "c6a78c28f55a847fe3c375902ec2232bc73e777e961e9c3887d6f328bf72d7b0"
+        "sha256": "b6b98925d9bc49549b9234f2e652bf6fce528b28371eb554de05037d41166b67"
       },
       {
         "fichier": "dr3_4.884566_4.895693.csv",
         "octets": 2542382,
-        "sha256": "50cd4918af5a08128278aec9d32e3a1063bfbee0bc7129fb19bbaa576281e071"
+        "sha256": "eccc83182f70544d3a9162871cfe0c3f145a27508a9c1749b1188a577b20ed50"
       },
       {
         "fichier": "dr3_4.895693_4.906922.csv",
         "octets": 2549212,
-        "sha256": "280827cd89de856b2eac038a4bd15cfe5ca527b910b1513b4f013538b1d2a9c8"
+        "sha256": "16b4c41c6801d7744155a1af0ee5a47102b2f13a0e92d3020f9c622ac18cca38"
       },
       {
         "fichier": "dr3_4.906922_4.918254.csv",
         "octets": 2545433,
-        "sha256": "5a14a24b0838735dc8f02d2c88dbda0d39b7e55a08d31c9476aaa0a794ec60f9"
+        "sha256": "48c1260fe8c856c2b78fccb6bce3a512e8675dbca376131c472d2e698a77d57a"
       },
       {
         "fichier": "dr3_4.918254_4.929692.csv",
         "octets": 2594491,
-        "sha256": "26e70ed24d780a03860bf3abb1230a6c9e865be7bbfcbb216f1f321021f41646"
+        "sha256": "196768a6fbb84f816319796725f336b77b974bd2b0bf6813abc19092cd8c203a"
       },
       {
         "fichier": "dr3_4.929692_4.941237.csv",
         "octets": 2576661,
-        "sha256": "576138af5ff6f580ccc110eb6607dd3b8cd17071f6680091b57c255d1256bf59"
+        "sha256": "d10b457f9703a008d3ee72a0ffcc2b9f7ea4ca2056b095e283300ed92c2097cb"
       },
       {
         "fichier": "dr3_4.941237_4.952891.csv",
         "octets": 2548869,
-        "sha256": "f7fe84439f4f702993fe8e4af483a788808aa823656ed0b3b398671c1238853b"
+        "sha256": "cc62e28156045aa01fb693c0e45784cf4a406b350898f9006b7adfa2246d8229"
       },
       {
         "fichier": "dr3_4.952891_4.964656.csv",
         "octets": 2564545,
-        "sha256": "ab3051b9f45d12a990ab0064f2fa7018fc6e20a394c49c20aae6631ce71e647e"
+        "sha256": "e2f685b0a8ef27679ebd006835d88cf44eb641e055abcf47db935aae98668a8d"
       },
       {
         "fichier": "dr3_4.964656_4.976533.csv",
         "octets": 2563439,
-        "sha256": "b1ca02729da93879ad571d6a3f0637c249c2fb048c3778bd3229745551c4d516"
+        "sha256": "9b885eb15063bc17c792e18050d22d6f50a13f2daca9f5c983819f22f155ea6b"
       },
       {
         "fichier": "dr3_4.976533_4.988524.csv",
         "octets": 2563394,
-        "sha256": "887ab27497ace6e12d64f960284c8ec38966239968702c8bb9b9d8f411c31ac6"
+        "sha256": "661f6c0aed3c871ce0ea1e6410e86ee19286b6eb44106893381cf5b479199f66"
       },
       {
         "fichier": "dr3_4.988524_5.000633.csv",
         "octets": 2564200,
-        "sha256": "295ebd452d7e8605367e8422ea01e1dc6a6d92b731444d9d17f4f8290bb52b48"
+        "sha256": "4682efdccfe7247685a7825cd9ce1cb2612fa9a123148caa3cfd313305f3b575"
       },
       {
         "fichier": "dr3_5.000633_5.012859.csv",
         "octets": 2608301,
-        "sha256": "b5e8ba40d6e7b891890bc21adf111bd3c81c35d7d5331bc0c02419bf14bb5fd3"
+        "sha256": "3d723950aff7d0b2ea85933eb074dba09c8f8813b83bc615939dfe6d83171734"
       },
       {
         "fichier": "dr3_5.012859_5.025206.csv",
         "octets": 2635655,
-        "sha256": "99257c080ec00c8a79644fe80eda059fa0ac5f7109091c0b880733f489724dc2"
+        "sha256": "2ec26e08f30e0c38dea11c80e7749481596393f5504ff2518a233b6f0bde3151"
       },
       {
         "fichier": "dr3_5.025206_5.037676.csv",
         "octets": 2614840,
-        "sha256": "95e8f87e7bd357c5e3c83db1b9305294c66cc1f89e4f15c3a226425b69c8a7ab"
+        "sha256": "cb92a33c45ba6f5f95663022f240ca025acad852e2e9532691ac42b1d9df0323"
       },
       {
         "fichier": "dr3_5.037676_5.050270.csv",
         "octets": 2623366,
-        "sha256": "793a733cb1ec3ee6a04411206ffb6d750565761dfeae20a31bbfcc5d50b7d428"
+        "sha256": "5a6d81c686fe73955f66e538a2515bbc803f19c446d8fb45646024edc79c08c1"
       },
       {
         "fichier": "dr3_5.050270_5.062991.csv",
         "octets": 2611968,
-        "sha256": "dda87b977b5c04698b232f38d6f83a2103c14f2a1fddc4298267282a62a96524"
+        "sha256": "f07b5abb02c88541f6edf1223167baffccf03173189b3be2285c7af1b69bc885"
       },
       {
         "fichier": "dr3_5.062991_5.075841.csv",
         "octets": 2617691,
-        "sha256": "768027c26253e5ea34ded8ff6546878e9faf8aa2dcb15bc2f6e2071d48bfcb3b"
+        "sha256": "95513617fc7edd682c95c2b10a125a7d3c05a1827f78ae7fbdf6dd275e085283"
       },
       {
         "fichier": "dr3_5.075841_5.088823.csv",
         "octets": 2623484,
-        "sha256": "0d66ef7b0ffbfe58c9bc84766b8e99f4d404147b664013e0f998e5eb7040fdd5"
+        "sha256": "fb8ed07e86b3476a30914b6e47b780aa2410a2395660e15b0a5bcc29ad8fe60a"
       },
       {
         "fichier": "dr3_5.088823_5.101939.csv",
         "octets": 2645542,
-        "sha256": "38e7e97e9d43bfd80111d5460220ddb177de66a943ce39cfaea5cd6daf4f9311"
+        "sha256": "548adaa83358fbd4c327f737410684d23a23c0f6215a5191d00114ebfbfd3cd5"
       },
       {
         "fichier": "dr3_5.101939_5.115190.csv",
         "octets": 2611501,
-        "sha256": "96f828778403d0a70e5fbddb79e5381398816ef76463e0b4098ed2c3773f0eb2"
+        "sha256": "1b52fdfeb0d48234017272a246bb47c3356b5d30c4edd7b47b9ae9d093462895"
       },
       {
         "fichier": "dr3_5.115190_5.128581.csv",
         "octets": 2632511,
-        "sha256": "a54e8dfb90aacb4eb7562f4782199c9d44fdbfddd265aeaa937fc2b5a1380508"
+        "sha256": "a56358031827ffe8ae5664081a0b210f7f3e697e6543485578fe280db52b6d96"
       },
       {
         "fichier": "dr3_5.128581_5.142113.csv",
         "octets": 2696669,
-        "sha256": "09d9fd45ebc8c64915964b793973fae133bbf31de3eada8d871499f93b5e0f6e"
+        "sha256": "c70b8471efa39dfa7c04f88858c6be8514c7e8e9e953e6ecfefd2adc0120ea9b"
       },
       {
         "fichier": "dr3_5.142113_5.155789.csv",
         "octets": 2680856,
-        "sha256": "c6ce369cb5f4d9c71c31ab539a4a8f029cb13587b52f69ef3870de98e4e553d4"
+        "sha256": "a02b76bc9d79385344b444c170c52783956474e882c2bf69cb9853d8f1a19c12"
       },
       {
         "fichier": "dr3_5.155789_5.169611.csv",
         "octets": 2670011,
-        "sha256": "f4ce1ba76b46702239dbc441453d085be9c977074bb70060a4da97fcba58b512"
+        "sha256": "f15a4b23c7c71935b40c4c5f82fe275066cfb7c7ec7b146040444fcac1ca9e7a"
       },
       {
         "fichier": "dr3_5.169611_5.183583.csv",
         "octets": 2715487,
-        "sha256": "12440634fcc708b3e7907b4044deaa4096bd9c24a850f72b4c25fcbad55d8388"
+        "sha256": "4e48005dc6f7b8f34aa8130556118197d92372a9d294f60c67081d573675f686"
       },
       {
         "fichier": "dr3_5.183583_5.197708.csv",
         "octets": 2698874,
-        "sha256": "70640ee37bab7bb2f75ad792a29599148eed1f77fad53a1742c04946f8565d0c"
+        "sha256": "03896ce9c403a9248b3935ca34839da47e6d6b90cd8daceda14a529aad615d73"
       },
       {
         "fichier": "dr3_5.197708_5.211987.csv",
         "octets": 2694012,
-        "sha256": "3728e4d8ad6b36d97e429a8d3afdc478f44946bc80782393b29fa72ec5359378"
+        "sha256": "fd1a0a11b72665b2934d8937a76512748144bdb880e9d14660b1e096cf888d2a"
       },
       {
         "fichier": "dr3_5.211987_5.226425.csv",
         "octets": 2677856,
-        "sha256": "a64e70a502a4c663222fe7ea74273b3eda41f2048ff22215fa0acaa7a44ba85f"
+        "sha256": "b47567813df686331e15c07ec299052b131ed3f5e0b781295bc47520f79b3f3b"
       },
       {
         "fichier": "dr3_5.226425_5.241024.csv",
         "octets": 2701614,
-        "sha256": "40eaef715ddb02f5a75b805ba8d537c04ad7056fc9b960d71ac274a5e19852f7"
+        "sha256": "2604207c801046a78fef82c73acccd0fb07486e1d049b18b233e2d42e9a6fa3c"
       },
       {
         "fichier": "dr3_5.241024_5.255787.csv",
         "octets": 2668287,
-        "sha256": "4f9e1c46631e84c73304685420802b62388d1eab5318224c5f5bd45c9638877c"
+        "sha256": "ddcd64d216e94eaec8f87cea261b36c4429eba12e22b7e58f0a399db270c5f61"
       },
       {
         "fichier": "dr3_5.255787_5.270719.csv",
         "octets": 2719447,
-        "sha256": "c7eff76bd6567c6a00674871ccc90878b5b67aeab9a9d301e1ab8245320f0159"
+        "sha256": "b208d73ff15887f35633df7628a808a93a0350a7f68c27dc1d42122b8a35eddd"
       },
       {
         "fichier": "dr3_5.270719_5.285821.csv",
         "octets": 2733794,
-        "sha256": "ad7aa85000c33db5043b667ab467be1eacbbabaf9dfbcba2aa9e837f523378a1"
+        "sha256": "2e8c550c4022348f01ee22798eb85c6b38ffdf12abec3c18c65631b795ca394d"
       },
       {
         "fichier": "dr3_5.285821_5.301098.csv",
         "octets": 2715829,
-        "sha256": "0127f309aba7f5c0af0ef6a427dbe36220d36af4a9f7ce66abe8c3b05ba425e2"
+        "sha256": "21ab62ae18dd181c8105e7f2cbf1ad348d36bce66b537f61a54494c139019820"
       },
       {
         "fichier": "dr3_5.301098_5.316553.csv",
         "octets": 2762108,
-        "sha256": "504a3c873d469a16c6232e114e3bd0051586c10af13b29fc57a647f3426cc239"
+        "sha256": "89d950526c7c86fa5b31bc10a8b5e9fd51650d358ddbba4063f6aa9682dd5b85"
       },
       {
         "fichier": "dr3_5.316553_5.332190.csv",
         "octets": 2734750,
-        "sha256": "62fa8fc7b033ef2681042ca39a9d0eb1f1c7b3325460a27b0d08fad7c9829c03"
+        "sha256": "618f06d97062027bccc8aea30873ecb07a4fa68569a71c4425dd26cfdbaeedf9"
       },
       {
         "fichier": "dr3_5.332190_5.348013.csv",
         "octets": 2783602,
-        "sha256": "26570b8328ab09effd353e68cd4be638063f9685abbc3068c48fd7ec7a438a8d"
+        "sha256": "2dc5650cca62b9a48d7380a4f9904ba9ed9068951b7dbeb2faa82458fd4847a9"
       },
       {
         "fichier": "dr3_5.348013_5.364025.csv",
         "octets": 2769767,
-        "sha256": "286ed05dd578a7bc2ff059e94a09ad6f8eaa446934bc1faf2ca0b2e3bdfa656b"
+        "sha256": "4635775f379dd7c37144bd319381d3ff316e970a8da75c0397051baa8676b0b6"
       },
       {
         "fichier": "dr3_5.364025_5.380231.csv",
         "octets": 2733704,
-        "sha256": "fe2bd57bf703ced30d8822b736696eaedd1d4a1a21417884b09c9107f1c3cc71"
+        "sha256": "a452e9308c3afc78b19229b8436ef05b740fa676acd36ef14827a23f269efc26"
       },
       {
         "fichier": "dr3_5.380231_5.396634.csv",
         "octets": 2763120,
-        "sha256": "7b8f2b627c94c7dfeac2f973ba4f5ed702a0ca4e3c20f220e43d4f4bd17a9652"
+        "sha256": "9bcec6fd0d4cfc65302ec53fc7d0da4aa21db135741e30a33a98e2762cf58147"
       },
       {
         "fichier": "dr3_5.396634_5.413239.csv",
         "octets": 2718931,
-        "sha256": "40915d4bbd121b2499208a94aad9eed636d33ee89f145a656f011e82c220f40c"
+        "sha256": "1de3f6d2c01aa2c33150cc85a6f42fb7f8eed9c22a9233ea9523a72f984ec991"
       },
       {
         "fichier": "dr3_5.413239_5.430051.csv",
         "octets": 2757849,
-        "sha256": "fb7764eba96006db8e5016c8fb7d59a0d69ecf68f96145548050b82489998d94"
+        "sha256": "7a6bf1ac83e3773dc1f4d63154994c90f0c09210083f6b83e257ae31ecc8305e"
       },
       {
         "fichier": "dr3_5.430051_5.447073.csv",
         "octets": 2771999,
-        "sha256": "83286d7498827667d5391a4b9fec9a3902aa85dcd7c956ee015a0c6206c03de1"
+        "sha256": "d0dab1d532aa30cac2d03f22dd5cc6ba9adf7344addb2e56d751d0134cc5b378"
       },
       {
         "fichier": "dr3_5.447073_5.464310.csv",
         "octets": 2772396,
-        "sha256": "f7df5984c30eabb7caf0a560f1360a3b8d738b0115f9525f31bc71a0485a5841"
+        "sha256": "b78a18ba023ca68076058400519eca55daa05551067760b59f7783ec3c59c300"
       },
       {
         "fichier": "dr3_5.464310_5.481768.csv",
         "octets": 2749368,
-        "sha256": "f4b5e37b7758201194f76e84b797e27a58af24718f08eb5f334ed11e4ea8c9df"
+        "sha256": "20bc848a71c64296bd99fbc4420cd79c4b3592d3ba2723b00053891fd9f7b249"
       },
       {
         "fichier": "dr3_5.481768_5.499452.csv",
         "octets": 2756790,
-        "sha256": "89bab72c2d0ebd363d37b89806651822dd5e0262086dd900554096ee6fe7476f"
+        "sha256": "8f6b19a76acca76261bb4d0932d2444fba840de05dc72b7dceff74f4f49a9373"
       },
       {
         "fichier": "dr3_5.499452_5.517365.csv",
         "octets": 2757139,
-        "sha256": "7f6eec8fb9fb95edce57d60ebbc29ecd86f47811e22bf2857864a466bb4d9f5c"
+        "sha256": "7cc9c1ff5e98126e301a347d574cadd07905bff625109187db011d0f182b0456"
       },
       {
         "fichier": "dr3_5.517365_5.535515.csv",
         "octets": 2797448,
-        "sha256": "0a66315c1ea70823d7278d456a151de22d3cbc6a9e7e13470831a9942abb10f7"
+        "sha256": "f5ef2467f563df3aa9aef570ca5bcc7de35a4f2f8014da6517965229a2a2c166"
       },
       {
         "fichier": "dr3_5.535515_5.553905.csv",
         "octets": 2811334,
-        "sha256": "2aa22c922b6cb4bed5e7a63d16469b86c4653a332c84f7bf780e7bc79ebfad42"
+        "sha256": "016523b63de82efff0cac2749c16a60ab7076c6190e987c0f74c6e18efd62484"
       },
       {
         "fichier": "dr3_5.553905_5.572543.csv",
         "octets": 2849257,
-        "sha256": "b1d82ea26349878ca42fb6f4f1358996bc939976c8bca71c7a8822b3f29c94fa"
+        "sha256": "07941385913c0f82a8c02ec902a2a1d689d8fbc08b327b44d0e33eb48021231c"
       },
       {
         "fichier": "dr3_5.572543_5.591433.csv",
         "octets": 2804301,
-        "sha256": "64aaa7710c26e32173fb6e4a290e9e2f5898950e741ca8e6834b100d688766c6"
+        "sha256": "55083f4a5fea6931aaa6ad7950b73c68a0ff0b6a55a079c2c3f22ba5dd6e601e"
       },
       {
         "fichier": "dr3_5.591433_5.610582.csv",
         "octets": 2847391,
-        "sha256": "5c2dd52e982da54ac9533d0c980d0ef0d81df9619701dd3e0cd80fdaa22e4b3b"
+        "sha256": "a7e84f2ebf52fbdceff7c9a71e7a30af32d09dabca49dddb049b4ae828ac5f05"
       },
       {
         "fichier": "dr3_5.610582_5.629996.csv",
         "octets": 2879436,
-        "sha256": "fecae1b0db2769a56fdd1993cc2c3e91d8a40f5a62c4b51de6ab21874764a288"
+        "sha256": "b81a63021b41eb092d9a5791fd52bdb3346f944e43fa59c13bf8a85396aa5847"
       },
       {
         "fichier": "dr3_5.629996_5.649681.csv",
         "octets": 2836118,
-        "sha256": "ed4943499e7b3686dbc1036f807e055501706d28eaafabf109008cc5589a3d38"
+        "sha256": "e48f726945a9812cbcc8f0eca42798515469ccb2875c498878654cebe2e65d56"
       },
       {
         "fichier": "dr3_5.649681_5.669645.csv",
         "octets": 2853679,
-        "sha256": "34f71f2f3c6297d0731e75b158f92f90a1e9a2ef6850ec5cb9ddcc6846c1d506"
+        "sha256": "355fe6609f00ed55733de16519b0eb8827973cbe852eef599abead4cda53e7ad"
       },
       {
         "fichier": "dr3_5.669645_5.689894.csv",
         "octets": 2881665,
-        "sha256": "4fc0c491616b769a75e9b5219c1f226d7deb0be2601caa1dee695cb2cc15cb79"
+        "sha256": "1022ab5d221390b5376ffe3c0fcb87b92fb97b41bb74fe5cbd7b4bd9cd9bfefd"
       },
       {
         "fichier": "dr3_5.689894_5.710435.csv",
         "octets": 2834256,
-        "sha256": "8e5d361a256a242fe8cbee3949682a4d4233a958d49d675721a9729c60cec22f"
+        "sha256": "d4c32748e8e740393022e6ec9441b73c2039579629de4787ea2e7aea167316d5"
       },
       {
         "fichier": "dr3_5.710435_5.731276.csv",
         "octets": 2925004,
-        "sha256": "9936911478ff86c839bf5bd02959821e967b523c8ad71aa2b53814a9576de4c5"
+        "sha256": "5718c9a6c75367306a5230247558fa22800791381c19b96b4e6ea3903a6f0604"
       },
       {
         "fichier": "dr3_5.731276_5.752425.csv",
         "octets": 2868253,
-        "sha256": "3f4b1a288226c38830be632032bafe57af8b27a9ce8f6ffc67ae516d2ddeafb3"
+        "sha256": "95008166e9505f5966bef99dbad56c79656701515c20750940d24c25caaf206e"
       },
       {
         "fichier": "dr3_5.752425_5.773889.csv",
         "octets": 2894147,
-        "sha256": "5576fb8d3ff8bc9d27f399027ad80068cd3811554ed2bb67f4439b74494ca1c5"
+        "sha256": "c7a70e9cac70cd06e7c399093b830e3fb9fe464f59942eec300073829705a0ac"
       },
       {
         "fichier": "dr3_5.773889_5.795678.csv",
         "octets": 2846765,
-        "sha256": "881cda5640a021cebbb067d29673f564d7dfcbdbe0fdb1386adec386115f1211"
+        "sha256": "14d0bce2489f9fdbe623c57a57834d5bca47631c646bb7243fe48be32ceaa9e8"
       },
       {
         "fichier": "dr3_5.795678_5.817799.csv",
         "octets": 2871435,
-        "sha256": "94e122976716f8048608710a3469a9dd0d20fb968766a49f12758998f906ac92"
+        "sha256": "17afca2ccd153059da669e9b4d84dc9d4ec91f521e4f2df5adbec65f594c4f7c"
       },
       {
         "fichier": "dr3_5.817799_5.840262.csv",
         "octets": 2880761,
-        "sha256": "cad38c6c905535eaa1ec8f0c05ad890b214707bdebd2dd7ddf1238194f1d7b80"
+        "sha256": "5ad49a8df24fc10d85fe5026bfc3fa808c9159df19678320ae4d732f37968713"
       },
       {
         "fichier": "dr3_5.840262_5.863076.csv",
         "octets": 2879591,
-        "sha256": "3d36cd9c79a6f3c8f461b4e0f208c9fd59cc4f3ed3e489ba0018c1ed92647bf8"
+        "sha256": "1fbdd99c8cf38aaed20f9b12905baef4a684e53eaab4ab214a6a46c89460eb6d"
       },
       {
         "fichier": "dr3_5.863076_5.886250.csv",
         "octets": 2893232,
-        "sha256": "fcd1712d76e23452e2de01f0be3bef7a6973bd9d1b038130a56b52653112d1f1"
+        "sha256": "906b64c40c0c53efed31b31222c735f9f6bc90e249cbc50771a5d9c7ede721d3"
       },
       {
         "fichier": "dr3_5.886250_5.909795.csv",
         "octets": 2933755,
-        "sha256": "af2923939874996c9248e616569f8e1bc38447b973155620a2e39b6e9107ad18"
+        "sha256": "c6ef74dd300dda6f17a4b7f75429fb32feba023eb5162d07c375eb3552754014"
       },
       {
         "fichier": "dr3_5.909795_5.933722.csv",
         "octets": 2933609,
-        "sha256": "12b7323bca57d728ff325bfa6b67240125271793eaa56ebd22523ef7b4ea0124"
+        "sha256": "5ca977471d545e8ef50186301383d0bd78a8873b1e37647f3d0b7ffc80f20f3f"
       },
       {
         "fichier": "dr3_5.933722_5.958041.csv",
         "octets": 2936811,
-        "sha256": "f03453d1a86480f8b09a07c358deb38dea9e3a4284611c722f164e569fd7fb6b"
+        "sha256": "ed8eace04264c00364fb0d592f201f24ce46783fa1d50579f49076e8a8b1687b"
       },
       {
         "fichier": "dr3_5.958041_5.982763.csv",
         "octets": 2919401,
-        "sha256": "17ec764573c1c2bc0de57d85462b986856aee518f6e2981dc20198c290cb0591"
+        "sha256": "606ad5e9b8bb697bb2ad60a36596a0055d2294e3b4b4f27ef702c28176320fa6"
       },
       {
         "fichier": "dr3_5.982763_6.007901.csv",
         "octets": 2939530,
-        "sha256": "9161674c8c8fa492c03f8f1b22d313c1854cac6110992976be8bf05c243fc963"
+        "sha256": "1103bd438457cb69dbeec97f2479398c3f1118477166ea6639ca39c6a57fe407"
       },
       {
         "fichier": "dr3_6.007901_6.033467.csv",
         "octets": 3008166,
-        "sha256": "bf1a7b0fe0b9d5131585590026a7c911e06f49076c2ca65ec4a76393c1d6bde1"
+        "sha256": "28071dffd3d97c7656b0ebdaa528894b9bfb0e4ad6f19b385cc383da5e6861ea"
       },
       {
         "fichier": "dr3_6.033467_6.059473.csv",
         "octets": 3008634,
-        "sha256": "9873ccd45b574d074b86123dc2aa70a18661effbc4f7d48cf48e052b00af2451"
+        "sha256": "49ced8a74c8d67c5b69f9e13b38a1661dbafd7c61cae1c61797f350b64ef1def"
       },
       {
         "fichier": "dr3_6.059473_6.085934.csv",
         "octets": 2987707,
-        "sha256": "e4aa75c435b2b5b3b0fab35c0170c052c527323ee165c8aaa57a1731315f72fd"
+        "sha256": "e6901fdf44684376c312edb6e7767c37a7bcf8adc792cada23098725ed6f178a"
       },
       {
         "fichier": "dr3_6.085934_6.112864.csv",
         "octets": 3017060,
-        "sha256": "3ded489e8daf7facd2f5dec45bbf5b8f228a6ab08062c204f67d360363f2fdc9"
+        "sha256": "edfdb17523490a18e3984abf1ac5b821e02ac82f423b2f75382ed60f28c1b414"
       },
       {
         "fichier": "dr3_6.112864_6.140276.csv",
         "octets": 3006681,
-        "sha256": "fd3ddfd9bc3366ddc822fee655ef185a8748abb5e78a2436eb883177f85e273f"
+        "sha256": "d44e0cbcfcaeb33a51de8c061366c44c3b0658ec1f059bd287ec42f476a902ff"
       },
       {
         "fichier": "dr3_6.140276_6.168187.csv",
         "octets": 2997642,
-        "sha256": "aff3f44ef7a7365ae8e8a3304408cf3372545862af6e0ee5c1f409de8bd337e0"
+        "sha256": "6868f8de011bbe5f7a0d8331da5d63959c3dc7b91c6cae9ae42b0a41bce1b471"
       },
       {
         "fichier": "dr3_6.168187_6.196612.csv",
         "octets": 3041794,
-        "sha256": "d31303054ef5b51c251915a1fbf6615e0127efa1dab794fd05767bb99de98b98"
+        "sha256": "5c19e42a19ad3a4d54e1211e0a4e47635013b173e14fd0746d8ba969febe61b0"
       },
       {
         "fichier": "dr3_6.196612_6.225568.csv",
         "octets": 3031578,
-        "sha256": "60d4f4cd52b25389997edd4f93c633d6e6b7f2b3716911f9b87a62e918229299"
+        "sha256": "b7153bc540f97aed3095275b304fa098120c645c7080f60fd46be889a687ef53"
       },
       {
         "fichier": "dr3_6.225568_6.255074.csv",
         "octets": 3063943,
-        "sha256": "f74d6b6b01096e82ca7ad6fa569c726e7c9aeb8ad5e6b2b0241b965625612de8"
+        "sha256": "e4e070c2d258f24bca130f318e0fa76bebe98635c165b83756d2c080ea722008"
       },
       {
         "fichier": "dr3_6.255074_6.285147.csv",
         "octets": 3031739,
-        "sha256": "171c820930c4162d253c5615b942e05c1100281cdfc6830e5771ca285d6e2cbe"
+        "sha256": "f031f0b8160ba1f053f891bed6a8f055fcfa11291948509fab1338cc282ee1c9"
       },
       {
         "fichier": "dr3_6.285147_6.315807.csv",
         "octets": 3065649,
-        "sha256": "3c1168f88683fe9c4145784605c379056a65c442a6d74c11936f58fe7da37fe4"
+        "sha256": "c59ba0736d03b52b16f7f478f432975c07b0ccd1deaa6b4850b9da5661167737"
       },
       {
         "fichier": "dr3_6.315807_6.347074.csv",
         "octets": 3062281,
-        "sha256": "76ed5693accf0e7cf8a9a20a187a2db03b442bde69906434206807a2f1371b89"
+        "sha256": "028881ae3ed768a379bcf7c20494b50edf6c91e3b6ca6201f7ac887a962b0304"
       },
       {
         "fichier": "dr3_6.347074_6.378969.csv",
         "octets": 3131072,
-        "sha256": "6f5a8e9b510dd0d673ba031322ffe6018d795b90afd9702325a486b88622404f"
+        "sha256": "714c42cb58ee7e00d40b023821fa7d22aa50469263e3fc0c97a953f45797e9c7"
       },
       {
         "fichier": "dr3_6.378969_6.411515.csv",
         "octets": 3152760,
-        "sha256": "009b4945b81cab1028e9864df7d299186a05e7953f3e2cdbb4a9c0694339b84f"
+        "sha256": "f23402236f12d648239a4dd8ef84d4729ec13cd22cd76d5f910345dd0c9b3ec7"
       },
       {
         "fichier": "dr3_6.411515_6.444736.csv",
         "octets": 3123435,
-        "sha256": "1e6350d34a20f9b994bf4e47ac9e1cb3dd1f8098f672583a378611e1084d9831"
+        "sha256": "c5c5e5874b7e8a4899479f0800239db5b0c73d0afb7b4a6177ba76b1bd58b91a"
       },
       {
         "fichier": "dr3_6.444736_6.478656.csv",
         "octets": 3103172,
-        "sha256": "f841f605fac94da6127f53dd429e3938ab41ee6511a925ac976d7fe4b612b537"
+        "sha256": "200ef7bae2121d6ad5215cf20aa292ca11afc08d7be9798e61a87efe4ec66d04"
       },
       {
         "fichier": "dr3_6.478656_6.513302.csv",
         "octets": 3118456,
-        "sha256": "2fc5acf62288e83f7fc29f12410ecbcde42402cac9e5edd137d5b5196b78c902"
+        "sha256": "1cb1f09dd57481bb97fff837229bc6b3768c1fbb35eefd70a08abc7d8a1f3be8"
       },
       {
         "fichier": "dr3_6.513302_6.548701.csv",
         "octets": 3105936,
-        "sha256": "84346992ff02b108a7b4b3a67532f3956538976cddab9c5c900fb5ab64049282"
+        "sha256": "9d5da5100d02ce29884d30ed60176f96abee08bdc29335389b9316661c9f3b98"
       },
       {
         "fichier": "dr3_6.548701_6.584883.csv",
         "octets": 3142117,
-        "sha256": "b23e28184def1a1497a548e43ff0cd5b0d5617a5a16ca1da8a752ae6eb508160"
+        "sha256": "37867a73d7c72caf17a251fde25ebe761443bbe303002928ed6328558cdf4202"
       },
       {
         "fichier": "dr3_6.584883_6.621877.csv",
         "octets": 3192613,
-        "sha256": "fbb1ff23379cfab4fe6f358afeb0acfc24d7e774a2b2481a729e6659c608eb18"
+        "sha256": "eb2d302c7e6a12c228802d7c0034976fe64111e088878611f85a88c779c4287d"
       },
       {
         "fichier": "dr3_6.621877_6.659717.csv",
         "octets": 3185098,
-        "sha256": "47f82f7d9d86cd18bb50f0b0cecef7aed8ea3e216c47114f2f73c8f1d0857d12"
+        "sha256": "3280f4cc06afac818c7758ad2f60e0856b6567cef499afc39f1a498315518594"
       },
       {
         "fichier": "dr3_6.659717_6.698438.csv",
         "octets": 3190049,
-        "sha256": "a379f67b86a124500c7285f353b7b9c95075259f7ebe1c05894e58b13f403f60"
+        "sha256": "55d292aa9c7f278c90dbbddc495224bcd2908ec6fbdb3f06a2a7aede9b2d5dc8"
       },
       {
         "fichier": "dr3_6.698438_6.738074.csv",
         "octets": 3191420,
-        "sha256": "6a27a803745624329e9de0570ae8bd8c543fd485c6cb55284515ce7424e1c558"
+        "sha256": "268b96b4ad9e83af7700230ae641043efdf08bae290f61618b214fffcf6d537c"
       },
       {
         "fichier": "dr3_6.738074_6.778666.csv",
         "octets": 3234455,
-        "sha256": "4ca6a72472b1d50537ffe0555996ca766645d11e282b74002302cec436576f31"
+        "sha256": "83feff41062dcf84cef7c23930c8202aa0dc237c482576086599ceb05e775d5d"
       },
       {
         "fichier": "dr3_6.778666_6.820254.csv",
         "octets": 3235627,
-        "sha256": "02bbf22277670685bb9466bdc84238d10e39598f3b853e15c9d787544a504d76"
+        "sha256": "f9dcef68d1fbe875a70b61e714982cb9308a5f2907f80731e1930e562212bcc9"
       },
       {
         "fichier": "dr3_6.820254_6.862882.csv",
         "octets": 3243341,
-        "sha256": "a723237c97282a5fb6e3df09807109100a8c6ee61a091c18f0479c6c9a569ebd"
+        "sha256": "d4551e1c5a3221ceaaa88a0e250767da249cc88edd9f9fed4e19fa3c4f6c87d0"
       },
       {
         "fichier": "dr3_6.862882_6.906595.csv",
         "octets": 3258686,
-        "sha256": "4643d9a5a39c2fdfe909197ac627ab0c5093ae7fba095bea7cd28572fea108bf"
+        "sha256": "b1a74863110b449bfea2ade59b3aa142fbbaba5d8fee201646c995fd9cd59107"
       },
       {
         "fichier": "dr3_6.906595_6.951445.csv",
         "octets": 3271008,
-        "sha256": "847702675e5f47e2644b235567b8b51923e01f52a1fa0a35850c817c06c65699"
+        "sha256": "084c92970634a9a690bf09643ef9b398b52280fefd5ecba29b8813774fd09f74"
       },
       {
         "fichier": "dr3_6.951445_6.997482.csv",
         "octets": 3308483,
-        "sha256": "0d19c3e087d4f89f22ff3ff10b4de1e230b9a169643cf53344ed9d362ad8df81"
+        "sha256": "378203b130142f5a79387479c623f9fc03bce7efb75608a0c73dbf8c8f2b1dc2"
       },
       {
         "fichier": "dr3_6.997482_7.044764.csv",
         "octets": 3360630,
-        "sha256": "7818085429527b8f7c35d21902fc61b897da0193f0f5897b0ee7b0bd9ac02dee"
+        "sha256": "246163f4d80b07b0f7c101d3b0b0012aba6486fd872b83e899c7f5529c7c0d1a"
       },
       {
         "fichier": "dr3_7.044764_7.093350.csv",
         "octets": 3348052,
-        "sha256": "2d188626e842bb9a1a610796312c5fd0536eeda72e1b639910f3fd4309b7122e"
+        "sha256": "ec8d916e846212b9d890e66ce75aef1d2fff3cf66de40d9c0dd13a9a21557910"
       },
       {
         "fichier": "dr3_7.093350_7.143305.csv",
         "octets": 3334111,
-        "sha256": "a770ea9918fa3e9f042a25ca9a2ea368a097138711fadb38c9f4afe34650296e"
+        "sha256": "cd1bb36de2e3e335d6093d26285dd19e8f19dcc800d1d489575100a8254fb91a"
       },
       {
         "fichier": "dr3_7.143305_7.194697.csv",
         "octets": 3358353,
-        "sha256": "8fea229acc1147953c9486adc3b9b6cbd85f7112215a0b46fe70f35a48968337"
+        "sha256": "bcfb17e67d04fad274fd105dbc7b080b1c6a11bace4af0cd39fc7335c93ef807"
       },
       {
         "fichier": "dr3_7.194697_7.247601.csv",
         "octets": 3356681,
-        "sha256": "ab96d6669d66a45726150f5b65dc610d1471aa79036864b764f7127b088ec7bf"
+        "sha256": "9618072a77670d716a45ff60da5099f2c66addc7783aa8546e93c98a723cd8e7"
       },
       {
         "fichier": "dr3_7.247601_7.302097.csv",
         "octets": 3394798,
-        "sha256": "1e361e4e3ae846f4ca37ac0b7c64ea5efb8aaec28d06d2f34ee9a914887e0e68"
+        "sha256": "c7d1a9e75f0520217db70813b08d65de387cd6af97ea8e01ce3ac983c6abe48f"
       },
       {
         "fichier": "dr3_7.302097_7.358269.csv",
         "octets": 3436041,
-        "sha256": "8712e72c5d475ba86a90162110c6fe3148fd952dda4c921a128ee2c60af5d292"
+        "sha256": "1c9587300be6370a00993e9b6e2bf5a5aa01df3fbd7d08c7be80632f5ac0521c"
       },
       {
         "fichier": "dr3_7.358269_7.416210.csv",
         "octets": 3499013,
-        "sha256": "61dbe765c7be810ddc7ca0921c1692f19fb50f36fb60cd2df7053104926fe1f1"
+        "sha256": "5825276f2ae035a618d3b9ac70dbd05e276e2cda459dee98d1426b1949a6713c"
       },
       {
         "fichier": "dr3_7.416210_7.476021.csv",
         "octets": 3436609,
-        "sha256": "625b79f4256ac651d0be22d7a9a04cec868fb5a57d5775c75ece58d02775a6bd"
+        "sha256": "b9bc9b23a7bbfa604887f687346b1448fd35f9d7764e8d80e193829ad081a47d"
       },
       {
         "fichier": "dr3_7.476021_7.537809.csv",
         "octets": 3459808,
-        "sha256": "7e3a99199f679525dacfc1aeed4c6e6b2b52a22121a133592460820736a16fdd"
+        "sha256": "a7cfdd6e702157a9c9078d0a4dc29e02bb44b95866b265427bcbb454f2e7bd28"
       },
       {
         "fichier": "dr3_7.537809_7.601692.csv",
         "octets": 3439392,
-        "sha256": "a033cef824e111d9af2b8428985ef5a2b0ff9ac47be3297dbf5275e2d1b1460f"
+        "sha256": "c2b8b8b467e756c47507275e243225357f7c9ed93bbebcb81ffe2797e60226a1"
       },
       {
         "fichier": "dr3_7.601692_7.667797.csv",
         "octets": 3495504,
-        "sha256": "d0c350a0ef7199969ff92bf924440c68928ef4424e38161adf55f347087a899f"
+        "sha256": "a29a9d3b8f846dd67f14bfad5ca2cf5fca59fb4bc2e10f7e45fc57e1b4a4840d"
       },
       {
         "fichier": "dr3_7.667797_7.736263.csv",
         "octets": 3456112,
-        "sha256": "30c8cccefcfa19ec9367b2921541e80cc6cca58ea6b5c76173a85393ebc93e68"
+        "sha256": "af53388fbff65fdc80150f07880d5635d22ec470bf73941f20b0c9442a670490"
       },
       {
         "fichier": "dr3_7.736263_7.807242.csv",
         "octets": 3512047,
-        "sha256": "4d58107963acf066d6425434bcd83b637c4b79fefe597a88f50351cf44d5fcb1"
+        "sha256": "344f78737e8234c014dd9a166675beb79129cc3aff1d74916f5b547b7fa514e1"
       },
       {
         "fichier": "dr3_7.807242_7.880899.csv",
         "octets": 3468810,
-        "sha256": "11b276165c28cf7207dbb86a465dd35c3e13b4467a1e546b2e7bbe0ff8f84dfe"
+        "sha256": "342b4411d37c89ed0015ec1d87f462cae19ae5aa2af6bae677b316ebf1f4c6f7"
       },
       {
         "fichier": "dr3_7.880899_7.957418.csv",
         "octets": 3542438,
-        "sha256": "def5fbe70014b86c5bb35807103860182883375f0089d380dfbbb3a7a3d7fc25"
+        "sha256": "41ee0b94d1e75f20def0538fe1f755d2d9861dd8e627819b47a4fbf5fd8aa20b"
       },
       {
         "fichier": "dr3_7.957418_8.036997.csv",
         "octets": 3607924,
-        "sha256": "022201eaaf2c20b99da00759f1f8c0dc6ddf537bb0d7f1b9f06646b9943a20a1"
+        "sha256": "4eb2ed1125ff2f445f5124284f8f533bf27d17d0333cf9575705a94cf76f5d5d"
       },
       {
         "fichier": "dr3_8.036997_8.119859.csv",
         "octets": 3552894,
-        "sha256": "a088184d7eeb7bca8ccdd4d68d4763066a73d93172517ca11111d9282ac5fa0a"
+        "sha256": "75fd08b5ee7e92e482686c77dc229f83a03dc2736bf2da2cda7596e0a8108e48"
       },
       {
         "fichier": "dr3_8.119859_8.206247.csv",
         "octets": 3523783,
-        "sha256": "271f6bf9780bc5ea8688a120fc5985fc2a725c431da250903825be35dd92b5ea"
+        "sha256": "025cceb13a0a93e980e0d2cc96415b17ed93f44e1e044ab9d51e7593279f9a6a"
       },
       {
         "fichier": "dr3_8.206247_8.296432.csv",
         "octets": 3549039,
-        "sha256": "245fcb4f31dfe844053b9fad620be66962e1a93e7481cd1068abfe190b6c49ab"
+        "sha256": "8ffa687c55d44b0036d21e38f70bed516986d08af34552a1d3a2a3dfd8e8f7e4"
       },
       {
         "fichier": "dr3_8.296432_8.390718.csv",
         "octets": 3639577,
-        "sha256": "8ae56937921bb7f92e49a7df0bd41faa14dd9da1fa361fc7dc15a02c80614619"
+        "sha256": "9e50971fc61a80cc36a6d3827f948326d7aabe13b865c10d5c88ca19e19ce05f"
       },
       {
         "fichier": "dr3_8.390718_8.489441.csv",
         "octets": 3573399,
-        "sha256": "3f970a126df8611fd19124e20a775377466934362e2af037e9902de203a81f1d"
+        "sha256": "6a7a92a4cf12053485465eb99630da50b5172fabd8232241e94baff22d605b25"
       },
       {
         "fichier": "dr3_8.489441_8.592981.csv",
         "octets": 3683437,
-        "sha256": "c3b900db92268f3c8bd109746bb2089aad29481e29d4afe57b74d3a097f11758"
+        "sha256": "983ad2af4ef9ab7b3f8f802f93349d1bdf23f3d98f73105c1bc0098facafa8c5"
       },
       {
         "fichier": "dr3_8.592981_8.701765.csv",
         "octets": 3695969,
-        "sha256": "a409fd309e58661f81f8fb8abb9399c611f4bdbe13a602d86f5713d491fe3029"
+        "sha256": "2294ff0da5bfda8d98d9e9404593cab0539122b3484797df2c6315ddbcf6cb19"
       },
       {
         "fichier": "dr3_8.701765_8.816275.csv",
         "octets": 3732571,
-        "sha256": "b070650cd627ca1453726ccab4c8e738442e1ebc7d0f451eee17edb6716e2294"
+        "sha256": "d78d2b1ac12f85c60790d558022329908e8d865dd611718036c80837c5a8fd19"
       },
       {
         "fichier": "dr3_8.816275_8.937061.csv",
         "octets": 3742058,
-        "sha256": "2653c7584f4595e0f0e9271eca4d6699947d4fc96b9a6e23d7d53399bc18e7ea"
+        "sha256": "6fd2a527137f95cc6a636398380e4529cfcf88b7431f02bdbbc2f43a55885333"
       },
       {
         "fichier": "dr3_8.937061_9.064750.csv",
         "octets": 3797176,
-        "sha256": "5be361449a92fc4303b757d3463abfec46bc50465d25f3a9c1b161569dc56043"
+        "sha256": "01aa7e993818d915ad2079833d233b9b527348ecd525b82027e845d3c9094245"
       },
       {
         "fichier": "dr3_9.064750_9.200065.csv",
         "octets": 3845416,
-        "sha256": "3a773cb6bf1de60cbb9b39736d2985833d3048a76ff0ef794513fce618bb751e"
+        "sha256": "2cc7fcb75e12c3b4d9ad5b2e27469b3b4de0b55df49e7205bdaff07310548a10"
       },
       {
         "fichier": "dr3_9.200065_9.343839.csv",
         "octets": 3830440,
-        "sha256": "50e0a2910850f0abe9559598b63200d95fda42756868486180dc724e393ea6ad"
+        "sha256": "3961e4a87b4c7b81f9a999511866abd4df96964dbb6c30722fb68d8c1404aa9d"
       },
       {
         "fichier": "dr3_9.343839_9.497044.csv",
         "octets": 3823938,
-        "sha256": "f17044f0aa8ca3d0455ddb694e5632c698c7a3f2615f6cd397a8f446acf2161f"
+        "sha256": "465ada2694297ebc0b6d78b8cbd30f5d5ccff9127ac1b22272878dee82a9e10b"
       },
       {
         "fichier": "dr3_9.497044_9.660819.csv",
         "octets": 3892136,
-        "sha256": "108177098e031d30edea3bf0fbd95e91f409f78caa15636724284c160e156435"
+        "sha256": "77d9728941c1e49d7f1434d711b8c57a66daf6f1a683bb43db0a6ae56f2a3ccc"
       },
       {
         "fichier": "dr3_9.660819_9.836508.csv",
         "octets": 3868638,
-        "sha256": "8b9088c457c5d1e21ccb7c40bfd94830b578d19a5c3966c9c6066ee6e0ce0806"
+        "sha256": "d8531d32217444296ad6422c1500577df8cc635e5121be738f833b57c58adf6d"
       },
       {
         "fichier": "dr3_9.836508_10.025718.csv",
         "octets": 3951964,
-        "sha256": "20ee426510a20c6d2870bfcd0f272695b7a77f4029082d574c5c322792b3dbe8"
+        "sha256": "9c8704ccb33994960535191220ae367d87db39155d1ba25e1c8b6c8efb5db8f8"
+      }
+    ],
+    "historique": [
+      {
+        "date_utc": "2026-12-03T10:17:56Z",
+        "serveur": "https://gea.esac.esa.int/tap-server/tap/sync",
+        "acces": "authentifié",
+        "schema": "gaiadr3",
+        "complet": true,
+        "n_serveur": 2877863,
+        "colonnes": [
+          "source_id",
+          "ra",
+          "dec",
+          "parallax",
+          "parallax_error",
+          "pmra",
+          "pmra_error",
+          "pmdec",
+          "pmdec_error",
+          "pmra_pmdec_corr",
+          "phot_g_mean_mag",
+          "bp_rp",
+          "radial_velocity",
+          "radial_velocity_error",
+          "ruwe",
+          "ipd_frac_multi_peak"
+        ],
+        "snr_min": 10,
+        "requete": "SELECT <colonnes> FROM gaiadr3.gaia_source WHERE parallax >= <lo> AND parallax < <hi> AND parallax_over_error > 10",
+        "tranches": [
+          {
+            "fichier": "dr3_10.025718_10.230381.csv",
+            "octets": 3964628,
+            "sha256": "8c4e62e72b4dc4f4a7528403fdb6bd1a2ccab72909c53960e06136a205e97f35"
+          },
+          {
+            "fichier": "dr3_10.230381_10.339223.csv",
+            "octets": 1981786,
+            "sha256": "e4cb49edf57446cb9bfda9801b86bf0746f116e73dfb70aa3f084aa8d4d98f01"
+          },
+          {
+            "fichier": "dr3_10.339223_10.452850.csv",
+            "octets": 2042952,
+            "sha256": "d511060d08a3ed7c22287264de783c03dc11c5f0779dd57705f6321188475c65"
+          },
+          {
+            "fichier": "dr3_10.452850_10.571642.csv",
+            "octets": 2006063,
+            "sha256": "3de5d41bbebaffdc235fbb22a90fa4ceb5e5be1b8f9e7e700b38c7d4da0314a5"
+          },
+          {
+            "fichier": "dr3_10.571642_10.696026.csv",
+            "octets": 2046700,
+            "sha256": "31a52870f7dfa5fa9b449ab0c8cb335b559d6e4e6f0fbf456d8962c257c114fc"
+          },
+          {
+            "fichier": "dr3_10.696026_10.826478.csv",
+            "octets": 2035784,
+            "sha256": "8f249af189942ad66fe3685e89121d6a538db8d614bde1bf9d955e1282b70746"
+          },
+          {
+            "fichier": "dr3_10.826478_10.963537.csv",
+            "octets": 2065123,
+            "sha256": "e55b18c6c0d8fb12e7ef56fbe509152b43cc6d58ab70320c32a8a672aef9059b"
+          },
+          {
+            "fichier": "dr3_10.963537_11.107810.csv",
+            "octets": 2095806,
+            "sha256": "15474593a7d21193d90b408774f5934d2327175065b2d4b29d568b5cf3a650d6"
+          },
+          {
+            "fichier": "dr3_11.107810_11.259991.csv",
+            "octets": 2074524,
+            "sha256": "026c078ad8f503619893e4ca0e19652e62ea53be97c2e510740bd4956f74bc46"
+          },
+          {
+            "fichier": "dr3_11.259991_11.420870.csv",
+            "octets": 2075571,
+            "sha256": "928cfb8975487106fbe3bf8d74592fdc98a329e273d12614ad69d2cf54f8a3bb"
+          },
+          {
+            "fichier": "dr3_11.420870_11.591356.csv",
+            "octets": 2086440,
+            "sha256": "c93f7ddb9e3b72e8a396b278a42a8ead28b9138d816ae4fecf7df1944067f519"
+          },
+          {
+            "fichier": "dr3_11.591356_11.772500.csv",
+            "octets": 2115360,
+            "sha256": "dd4b37a5af266215bebc5de56e5d9d9245fb27aa6c6902d8c5c341e3b164d730"
+          },
+          {
+            "fichier": "dr3_11.772500_11.965526.csv",
+            "octets": 2149954,
+            "sha256": "cbf3d786a4a9af081d3a93c4347d958ffa92ed3079f03ba21ce0f664835248e2"
+          },
+          {
+            "fichier": "dr3_11.965526_12.171869.csv",
+            "octets": 2124001,
+            "sha256": "a4aef065fe596cbde24a835dc953ccc40070605571e5050adbfc20d5d88b17a8"
+          },
+          {
+            "fichier": "dr3_12.171869_12.393224.csv",
+            "octets": 2143419,
+            "sha256": "c17d19e443abde21beec1f07d9c116099e8089d25342ec683616e48d4014d045"
+          },
+          {
+            "fichier": "dr3_12.393224_12.631613.csv",
+            "octets": 2178987,
+            "sha256": "1a241212721f9d5bba7c3a21198b4980ae8979ce17af033c6eda0f83d5cb63a1"
+          },
+          {
+            "fichier": "dr3_12.631613_12.889472.csv",
+            "octets": 2188022,
+            "sha256": "139969d270f8e544dcec6729ce41216bce675b34f5216039f7d24814e588136f"
+          },
+          {
+            "fichier": "dr3_12.889472_13.169766.csv",
+            "octets": 2182109,
+            "sha256": "ecbcc128abc0d61b342cc21b5dd288439d93714762093852b37956c6d11de186"
+          },
+          {
+            "fichier": "dr3_13.169766_13.476148.csv",
+            "octets": 2268486,
+            "sha256": "34af915d818ef95c12cdb3fe7bc030ded9f66fd735a6a1b8632fff79daa75a0b"
+          },
+          {
+            "fichier": "dr3_13.476148_13.813191.csv",
+            "octets": 2256452,
+            "sha256": "871487827ef4ad66117732bd289ceaaf5b696e940bda367c95649478c97b027c"
+          },
+          {
+            "fichier": "dr3_13.813191_14.186700.csv",
+            "octets": 2255264,
+            "sha256": "2bf8887d740b035cbc5b8dd86e91fa414ef384d7e41d8d7485169e8b9a4c7536"
+          },
+          {
+            "fichier": "dr3_14.186700_14.604193.csv",
+            "octets": 2260095,
+            "sha256": "d926b64bc896febd1dae42126b586fb21d4a8e922347d238f5a1d54254a38ae0"
+          },
+          {
+            "fichier": "dr3_14.604193_15.075618.csv",
+            "octets": 2290190,
+            "sha256": "a3d35c3478c4c113e3865ddfc6c66126b87f2bc7762cdceb8c31173b6d1a9298"
+          },
+          {
+            "fichier": "dr3_15.075618_15.614484.csv",
+            "octets": 2308677,
+            "sha256": "dd4aef55de4c5314c1e37e60bf65721e243f4af36ae2be0bda69c0d3646f9881"
+          },
+          {
+            "fichier": "dr3_15.614484_16.239717.csv",
+            "octets": 2308562,
+            "sha256": "83b697f59350558129da4d9f75441515e739840868e27f1678a80ee03c0c5bb1"
+          },
+          {
+            "fichier": "dr3_16.239717_16.978883.csv",
+            "octets": 2303304,
+            "sha256": "a7b17bf3e8221b2b8c1c9a3d3f3de32ad2081eedfde37686c8a79cd16dc17877"
+          },
+          {
+            "fichier": "dr3_16.978883_17.874122.csv",
+            "octets": 2339732,
+            "sha256": "8176abc657d2aab51f149eb7c01149e8fb4c799945cfe915fedd9ccf273763c7"
+          },
+          {
+            "fichier": "dr3_17.874122_18.994089.csv",
+            "octets": 2367225,
+            "sha256": "df7a1cf6f38e3879169689b82e37afddece0b9f0b770c21a8d0d81e36237fb46"
+          },
+          {
+            "fichier": "dr3_18.994089_20.460762.csv",
+            "octets": 2413002,
+            "sha256": "5bb1abbbd0334168a27a4c231ed5df5459119a928bc8b02a1a801fb1647f8bea"
+          },
+          {
+            "fichier": "dr3_20.460762_22.519982.csv",
+            "octets": 2430709,
+            "sha256": "641e8239c3b00a16fe9eb7e2bbf945c9029a07b288a59e398ae2642793c53943"
+          },
+          {
+            "fichier": "dr3_22.519982_25.778944.csv",
+            "octets": 2397436,
+            "sha256": "c44fcc786204562fa879ee0e0ec16bde0a28422a82c15d89a18cf030b5ff2ff8"
+          },
+          {
+            "fichier": "dr3_25.778944_32.479435.csv",
+            "octets": 2281393,
+            "sha256": "e7f893489a605f362a235b7340afefe61e903ba79f78c368136ba7000fa31201"
+          },
+          {
+            "fichier": "dr3_32.479435_1000000.000000.csv",
+            "octets": 2079285,
+            "sha256": "51293c874b859e045457a50921a12d068372bd74ca8b243e5a5d57eaa49561c3"
+          },
+          {
+            "fichier": "dr3_4.500000_4.508007.csv",
+            "octets": 2399071,
+            "sha256": "52d30f6814dc2e14e5c98ad610ea7bc87314a0c7baa3dbb5b3c10cf47a6b19be"
+          },
+          {
+            "fichier": "dr3_4.508007_4.516072.csv",
+            "octets": 2397766,
+            "sha256": "c76889c9897dd4b559784e305e4878f66574ab25ef3623dbee293fe347a5104b"
+          },
+          {
+            "fichier": "dr3_4.516072_4.524194.csv",
+            "octets": 2400833,
+            "sha256": "a29ec9334cf4221009da52609c1a866b677c2d200c59d6fd9aa7cda8c8ed7949"
+          },
+          {
+            "fichier": "dr3_4.524194_4.532375.csv",
+            "octets": 2375631,
+            "sha256": "c70b6e01fff90d385e1dfb0c7de57c1f430eaa2c461c585fd525974d15441e1a"
+          },
+          {
+            "fichier": "dr3_4.532375_4.540616.csv",
+            "octets": 2427820,
+            "sha256": "a26f40e7a0d4a57811672e38ded1d844255c074698545d43e80bcee8ea88e1a5"
+          },
+          {
+            "fichier": "dr3_4.540616_4.548917.csv",
+            "octets": 2436036,
+            "sha256": "5ccc0667f6b87d35bf1e1415aef46e106d83b33c6cc23e490e05578e384f85cb"
+          },
+          {
+            "fichier": "dr3_4.548917_4.557279.csv",
+            "octets": 2412919,
+            "sha256": "8eda068c9dc688d194c21ab27f16c3512eb78626e9dd6f4cffaddd9199fbecd8"
+          },
+          {
+            "fichier": "dr3_4.557279_4.565703.csv",
+            "octets": 2430064,
+            "sha256": "c9d14afdd7360e13bcf76bc3b1f1660eceab24ef21e874bca972ddfdecb8f6d9"
+          },
+          {
+            "fichier": "dr3_4.565703_4.574189.csv",
+            "octets": 2449951,
+            "sha256": "5480b630ffd5391c2c5f717c9dfba23a8e3b28664a947463db43266b3277dab1"
+          },
+          {
+            "fichier": "dr3_4.574189_4.582739.csv",
+            "octets": 2425291,
+            "sha256": "4c4048a07eb28f68a7a0cc106a49b16eeb1e2007f5129212bedc5b143b1231c4"
+          },
+          {
+            "fichier": "dr3_4.582739_4.591353.csv",
+            "octets": 2461041,
+            "sha256": "b3f844ae8dcdc5f68ffb0b97aa73aeae408501b952c5032890638a61a925e3a5"
+          },
+          {
+            "fichier": "dr3_4.591353_4.600033.csv",
+            "octets": 2410170,
+            "sha256": "7e2b909c4085f9f209024da17839024ef83e7ac0f914283385bd77669c70bc12"
+          },
+          {
+            "fichier": "dr3_4.600033_4.608778.csv",
+            "octets": 2436264,
+            "sha256": "a43b26f5484a5d3bd0720ec8b72d07ddc10b425e55dc1b53f3c24035ec801cdb"
+          },
+          {
+            "fichier": "dr3_4.608778_4.617590.csv",
+            "octets": 2427569,
+            "sha256": "4ca204bc1e91478201582e0408ad2ef711a3f22a0d5acfe09d521d8959db52e1"
+          },
+          {
+            "fichier": "dr3_4.617590_4.626470.csv",
+            "octets": 2458473,
+            "sha256": "ed697a059f1f37f3f235a37f7bb097760312ba60ced23bc93163c8a78e611e30"
+          },
+          {
+            "fichier": "dr3_4.626470_4.635419.csv",
+            "octets": 2473985,
+            "sha256": "f126f93dba47d880b605b09328fe932c4f24b41857b6accb2f44e9d0f2eeecec"
+          },
+          {
+            "fichier": "dr3_4.635419_4.644437.csv",
+            "octets": 2461676,
+            "sha256": "2dd4aa56af42a8d79e089bb9795e2e7bf67b8cc404a5fd765b796164aed7ee4d"
+          },
+          {
+            "fichier": "dr3_4.644437_4.653526.csv",
+            "octets": 2440264,
+            "sha256": "fbbd06144d75f18029abdb0f1643b553f2051a0f3bd95dee983b884cdd5fbcce"
+          },
+          {
+            "fichier": "dr3_4.653526_4.662687.csv",
+            "octets": 2472821,
+            "sha256": "272e1d2f7738445a3f96eb0b150c00c94317ade3426bcc6078a77cb5fbb47aa2"
+          },
+          {
+            "fichier": "dr3_4.662687_4.671920.csv",
+            "octets": 2431324,
+            "sha256": "37082d76076b6deed2ef71b2c5b5740135188297577173c96255bf17d7f36483"
+          },
+          {
+            "fichier": "dr3_4.671920_4.681226.csv",
+            "octets": 2487361,
+            "sha256": "85229244deb9ee00f5b8e8648c1d51ca6391f9a88092379786eefbfb4ffcb94f"
+          },
+          {
+            "fichier": "dr3_4.681226_4.690608.csv",
+            "octets": 2494587,
+            "sha256": "8f7a0a3147ab878d165185a579bd40453d4ff50c1d9772f55a56454bd72193c3"
+          },
+          {
+            "fichier": "dr3_4.690608_4.700064.csv",
+            "octets": 2492061,
+            "sha256": "91c2e180fdef02c1319330ea739ec852a63e08d557a0308ece7afd61e6bc10b9"
+          },
+          {
+            "fichier": "dr3_4.700064_4.709598.csv",
+            "octets": 2519451,
+            "sha256": "03e90890c9cc3fb22b49b5574564115ddddbc921f07fe33f986e8a22f5f34f62"
+          },
+          {
+            "fichier": "dr3_4.709598_4.719210.csv",
+            "octets": 2471350,
+            "sha256": "7dd00155f56ebe8216d00fc9a86073670e1e611ad023da5b0d806371fb35344e"
+          },
+          {
+            "fichier": "dr3_4.719210_4.728900.csv",
+            "octets": 2480715,
+            "sha256": "6e76f673fdf80ff9d3259194cc761bc7fbc68ca23d2ce5380aadfefb5a8cb3aa"
+          },
+          {
+            "fichier": "dr3_4.728900_4.738670.csv",
+            "octets": 2483928,
+            "sha256": "e3cc9815eeb63067688c72cd0b8831dcb0461a55c7cdcdfb8dba95d826278c3b"
+          },
+          {
+            "fichier": "dr3_4.738670_4.748522.csv",
+            "octets": 2537865,
+            "sha256": "ec83533d2e6c47fed5ab4be06c527cf69830f1e65284a29a13630fdb04fa4d2f"
+          },
+          {
+            "fichier": "dr3_4.748522_4.758456.csv",
+            "octets": 2495323,
+            "sha256": "34eb499d52bc71e7f6a944ea45b1c5e2267adf9ffbe302a3ba291bfd751af7e6"
+          },
+          {
+            "fichier": "dr3_4.758456_4.768474.csv",
+            "octets": 2476015,
+            "sha256": "5942c7a4c39187b3bcb8f083ca249b28ad05165ff1568046f44f6398b2b9a7e4"
+          },
+          {
+            "fichier": "dr3_4.768474_4.778577.csv",
+            "octets": 2509858,
+            "sha256": "08173d0407ba4db621f13d47a7479787bc9ee0beb64071e75baa05cb0054b8cc"
+          },
+          {
+            "fichier": "dr3_4.778577_4.788766.csv",
+            "octets": 2510272,
+            "sha256": "5960396b8342740316fa1f1a754c576a5d2dbb4dfaeaf158aed3bffaf757de50"
+          },
+          {
+            "fichier": "dr3_4.788766_4.799042.csv",
+            "octets": 2498951,
+            "sha256": "5e188f4e171b1c34a062af18fa0c1cffe724414726d12cb4c98952ff39295086"
+          },
+          {
+            "fichier": "dr3_4.799042_4.809407.csv",
+            "octets": 2571623,
+            "sha256": "df1501d40dfbc52eecdd5fef2dfadda921d312d636e12d335bb92a1bb2258080"
+          },
+          {
+            "fichier": "dr3_4.809407_4.819863.csv",
+            "octets": 2544852,
+            "sha256": "f7382726189b608e8c7e6532fa93f4ae283ff2b388f5d2a91d2161159dd265d6"
+          },
+          {
+            "fichier": "dr3_4.819863_4.830409.csv",
+            "octets": 2568832,
+            "sha256": "02cb9fbbb98f4a313dbdcfd8429c36530c2f9ea653c112339cbc4607f5618175"
+          },
+          {
+            "fichier": "dr3_4.830409_4.841049.csv",
+            "octets": 2572723,
+            "sha256": "4f026aa79d0a49ca51d9f913f48ddc35d4d75edf5278bd4f566f729bf88ce599"
+          },
+          {
+            "fichier": "dr3_4.841049_4.851783.csv",
+            "octets": 2534079,
+            "sha256": "3ddb7936dec1909fe4a2a208a274bfab3b6fbe6a275c37b2ce82bc0f88cc14cf"
+          },
+          {
+            "fichier": "dr3_4.851783_4.862613.csv",
+            "octets": 2564125,
+            "sha256": "3ab6b3c2fd14d03019a2390179a57610900b13faa2a61feb872efd59c52c79a9"
+          },
+          {
+            "fichier": "dr3_4.862613_4.873540.csv",
+            "octets": 2560333,
+            "sha256": "8a4fd4cf86717d2114706719374cbfe91c393f929b49e680586068c7890e482e"
+          },
+          {
+            "fichier": "dr3_4.873540_4.884566.csv",
+            "octets": 2561217,
+            "sha256": "c6a78c28f55a847fe3c375902ec2232bc73e777e961e9c3887d6f328bf72d7b0"
+          },
+          {
+            "fichier": "dr3_4.884566_4.895693.csv",
+            "octets": 2542382,
+            "sha256": "50cd4918af5a08128278aec9d32e3a1063bfbee0bc7129fb19bbaa576281e071"
+          },
+          {
+            "fichier": "dr3_4.895693_4.906922.csv",
+            "octets": 2549212,
+            "sha256": "280827cd89de856b2eac038a4bd15cfe5ca527b910b1513b4f013538b1d2a9c8"
+          },
+          {
+            "fichier": "dr3_4.906922_4.918254.csv",
+            "octets": 2545433,
+            "sha256": "5a14a24b0838735dc8f02d2c88dbda0d39b7e55a08d31c9476aaa0a794ec60f9"
+          },
+          {
+            "fichier": "dr3_4.918254_4.929692.csv",
+            "octets": 2594491,
+            "sha256": "26e70ed24d780a03860bf3abb1230a6c9e865be7bbfcbb216f1f321021f41646"
+          },
+          {
+            "fichier": "dr3_4.929692_4.941237.csv",
+            "octets": 2576661,
+            "sha256": "576138af5ff6f580ccc110eb6607dd3b8cd17071f6680091b57c255d1256bf59"
+          },
+          {
+            "fichier": "dr3_4.941237_4.952891.csv",
+            "octets": 2548869,
+            "sha256": "f7fe84439f4f702993fe8e4af483a788808aa823656ed0b3b398671c1238853b"
+          },
+          {
+            "fichier": "dr3_4.952891_4.964656.csv",
+            "octets": 2564545,
+            "sha256": "ab3051b9f45d12a990ab0064f2fa7018fc6e20a394c49c20aae6631ce71e647e"
+          },
+          {
+            "fichier": "dr3_4.964656_4.976533.csv",
+            "octets": 2563439,
+            "sha256": "b1ca02729da93879ad571d6a3f0637c249c2fb048c3778bd3229745551c4d516"
+          },
+          {
+            "fichier": "dr3_4.976533_4.988524.csv",
+            "octets": 2563394,
+            "sha256": "887ab27497ace6e12d64f960284c8ec38966239968702c8bb9b9d8f411c31ac6"
+          },
+          {
+            "fichier": "dr3_4.988524_5.000633.csv",
+            "octets": 2564200,
+            "sha256": "295ebd452d7e8605367e8422ea01e1dc6a6d92b731444d9d17f4f8290bb52b48"
+          },
+          {
+            "fichier": "dr3_5.000633_5.012859.csv",
+            "octets": 2608301,
+            "sha256": "b5e8ba40d6e7b891890bc21adf111bd3c81c35d7d5331bc0c02419bf14bb5fd3"
+          },
+          {
+            "fichier": "dr3_5.012859_5.025206.csv",
+            "octets": 2635655,
+            "sha256": "99257c080ec00c8a79644fe80eda059fa0ac5f7109091c0b880733f489724dc2"
+          },
+          {
+            "fichier": "dr3_5.025206_5.037676.csv",
+            "octets": 2614840,
+            "sha256": "95e8f87e7bd357c5e3c83db1b9305294c66cc1f89e4f15c3a226425b69c8a7ab"
+          },
+          {
+            "fichier": "dr3_5.037676_5.050270.csv",
+            "octets": 2623366,
+            "sha256": "793a733cb1ec3ee6a04411206ffb6d750565761dfeae20a31bbfcc5d50b7d428"
+          },
+          {
+            "fichier": "dr3_5.050270_5.062991.csv",
+            "octets": 2611968,
+            "sha256": "dda87b977b5c04698b232f38d6f83a2103c14f2a1fddc4298267282a62a96524"
+          },
+          {
+            "fichier": "dr3_5.062991_5.075841.csv",
+            "octets": 2617691,
+            "sha256": "768027c26253e5ea34ded8ff6546878e9faf8aa2dcb15bc2f6e2071d48bfcb3b"
+          },
+          {
+            "fichier": "dr3_5.075841_5.088823.csv",
+            "octets": 2623484,
+            "sha256": "0d66ef7b0ffbfe58c9bc84766b8e99f4d404147b664013e0f998e5eb7040fdd5"
+          },
+          {
+            "fichier": "dr3_5.088823_5.101939.csv",
+            "octets": 2645542,
+            "sha256": "38e7e97e9d43bfd80111d5460220ddb177de66a943ce39cfaea5cd6daf4f9311"
+          },
+          {
+            "fichier": "dr3_5.101939_5.115190.csv",
+            "octets": 2611501,
+            "sha256": "96f828778403d0a70e5fbddb79e5381398816ef76463e0b4098ed2c3773f0eb2"
+          },
+          {
+            "fichier": "dr3_5.115190_5.128581.csv",
+            "octets": 2632511,
+            "sha256": "a54e8dfb90aacb4eb7562f4782199c9d44fdbfddd265aeaa937fc2b5a1380508"
+          },
+          {
+            "fichier": "dr3_5.128581_5.142113.csv",
+            "octets": 2696669,
+            "sha256": "09d9fd45ebc8c64915964b793973fae133bbf31de3eada8d871499f93b5e0f6e"
+          },
+          {
+            "fichier": "dr3_5.142113_5.155789.csv",
+            "octets": 2680856,
+            "sha256": "c6ce369cb5f4d9c71c31ab539a4a8f029cb13587b52f69ef3870de98e4e553d4"
+          },
+          {
+            "fichier": "dr3_5.155789_5.169611.csv",
+            "octets": 2670011,
+            "sha256": "f4ce1ba76b46702239dbc441453d085be9c977074bb70060a4da97fcba58b512"
+          },
+          {
+            "fichier": "dr3_5.169611_5.183583.csv",
+            "octets": 2715487,
+            "sha256": "12440634fcc708b3e7907b4044deaa4096bd9c24a850f72b4c25fcbad55d8388"
+          },
+          {
+            "fichier": "dr3_5.183583_5.197708.csv",
+            "octets": 2698874,
+            "sha256": "70640ee37bab7bb2f75ad792a29599148eed1f77fad53a1742c04946f8565d0c"
+          },
+          {
+            "fichier": "dr3_5.197708_5.211987.csv",
+            "octets": 2694012,
+            "sha256": "3728e4d8ad6b36d97e429a8d3afdc478f44946bc80782393b29fa72ec5359378"
+          },
+          {
+            "fichier": "dr3_5.211987_5.226425.csv",
+            "octets": 2677856,
+            "sha256": "a64e70a502a4c663222fe7ea74273b3eda41f2048ff22215fa0acaa7a44ba85f"
+          },
+          {
+            "fichier": "dr3_5.226425_5.241024.csv",
+            "octets": 2701614,
+            "sha256": "40eaef715ddb02f5a75b805ba8d537c04ad7056fc9b960d71ac274a5e19852f7"
+          },
+          {
+            "fichier": "dr3_5.241024_5.255787.csv",
+            "octets": 2668287,
+            "sha256": "4f9e1c46631e84c73304685420802b62388d1eab5318224c5f5bd45c9638877c"
+          },
+          {
+            "fichier": "dr3_5.255787_5.270719.csv",
+            "octets": 2719447,
+            "sha256": "c7eff76bd6567c6a00674871ccc90878b5b67aeab9a9d301e1ab8245320f0159"
+          },
+          {
+            "fichier": "dr3_5.270719_5.285821.csv",
+            "octets": 2733794,
+            "sha256": "ad7aa85000c33db5043b667ab467be1eacbbabaf9dfbcba2aa9e837f523378a1"
+          },
+          {
+            "fichier": "dr3_5.285821_5.301098.csv",
+            "octets": 2715829,
+            "sha256": "0127f309aba7f5c0af0ef6a427dbe36220d36af4a9f7ce66abe8c3b05ba425e2"
+          },
+          {
+            "fichier": "dr3_5.301098_5.316553.csv",
+            "octets": 2762108,
+            "sha256": "504a3c873d469a16c6232e114e3bd0051586c10af13b29fc57a647f3426cc239"
+          },
+          {
+            "fichier": "dr3_5.316553_5.332190.csv",
+            "octets": 2734750,
+            "sha256": "62fa8fc7b033ef2681042ca39a9d0eb1f1c7b3325460a27b0d08fad7c9829c03"
+          },
+          {
+            "fichier": "dr3_5.332190_5.348013.csv",
+            "octets": 2783602,
+            "sha256": "26570b8328ab09effd353e68cd4be638063f9685abbc3068c48fd7ec7a438a8d"
+          },
+          {
+            "fichier": "dr3_5.348013_5.364025.csv",
+            "octets": 2769767,
+            "sha256": "286ed05dd578a7bc2ff059e94a09ad6f8eaa446934bc1faf2ca0b2e3bdfa656b"
+          },
+          {
+            "fichier": "dr3_5.364025_5.380231.csv",
+            "octets": 2733704,
+            "sha256": "fe2bd57bf703ced30d8822b736696eaedd1d4a1a21417884b09c9107f1c3cc71"
+          },
+          {
+            "fichier": "dr3_5.380231_5.396634.csv",
+            "octets": 2763120,
+            "sha256": "7b8f2b627c94c7dfeac2f973ba4f5ed702a0ca4e3c20f220e43d4f4bd17a9652"
+          },
+          {
+            "fichier": "dr3_5.396634_5.413239.csv",
+            "octets": 2718931,
+            "sha256": "40915d4bbd121b2499208a94aad9eed636d33ee89f145a656f011e82c220f40c"
+          },
+          {
+            "fichier": "dr3_5.413239_5.430051.csv",
+            "octets": 2757849,
+            "sha256": "fb7764eba96006db8e5016c8fb7d59a0d69ecf68f96145548050b82489998d94"
+          },
+          {
+            "fichier": "dr3_5.430051_5.447073.csv",
+            "octets": 2771999,
+            "sha256": "83286d7498827667d5391a4b9fec9a3902aa85dcd7c956ee015a0c6206c03de1"
+          },
+          {
+            "fichier": "dr3_5.447073_5.464310.csv",
+            "octets": 2772396,
+            "sha256": "f7df5984c30eabb7caf0a560f1360a3b8d738b0115f9525f31bc71a0485a5841"
+          },
+          {
+            "fichier": "dr3_5.464310_5.481768.csv",
+            "octets": 2749368,
+            "sha256": "f4b5e37b7758201194f76e84b797e27a58af24718f08eb5f334ed11e4ea8c9df"
+          },
+          {
+            "fichier": "dr3_5.481768_5.499452.csv",
+            "octets": 2756790,
+            "sha256": "89bab72c2d0ebd363d37b89806651822dd5e0262086dd900554096ee6fe7476f"
+          },
+          {
+            "fichier": "dr3_5.499452_5.517365.csv",
+            "octets": 2757139,
+            "sha256": "7f6eec8fb9fb95edce57d60ebbc29ecd86f47811e22bf2857864a466bb4d9f5c"
+          },
+          {
+            "fichier": "dr3_5.517365_5.535515.csv",
+            "octets": 2797448,
+            "sha256": "0a66315c1ea70823d7278d456a151de22d3cbc6a9e7e13470831a9942abb10f7"
+          },
+          {
+            "fichier": "dr3_5.535515_5.553905.csv",
+            "octets": 2811334,
+            "sha256": "2aa22c922b6cb4bed5e7a63d16469b86c4653a332c84f7bf780e7bc79ebfad42"
+          },
+          {
+            "fichier": "dr3_5.553905_5.572543.csv",
+            "octets": 2849257,
+            "sha256": "b1d82ea26349878ca42fb6f4f1358996bc939976c8bca71c7a8822b3f29c94fa"
+          },
+          {
+            "fichier": "dr3_5.572543_5.591433.csv",
+            "octets": 2804301,
+            "sha256": "64aaa7710c26e32173fb6e4a290e9e2f5898950e741ca8e6834b100d688766c6"
+          },
+          {
+            "fichier": "dr3_5.591433_5.610582.csv",
+            "octets": 2847391,
+            "sha256": "5c2dd52e982da54ac9533d0c980d0ef0d81df9619701dd3e0cd80fdaa22e4b3b"
+          },
+          {
+            "fichier": "dr3_5.610582_5.629996.csv",
+            "octets": 2879436,
+            "sha256": "fecae1b0db2769a56fdd1993cc2c3e91d8a40f5a62c4b51de6ab21874764a288"
+          },
+          {
+            "fichier": "dr3_5.629996_5.649681.csv",
+            "octets": 2836118,
+            "sha256": "ed4943499e7b3686dbc1036f807e055501706d28eaafabf109008cc5589a3d38"
+          },
+          {
+            "fichier": "dr3_5.649681_5.669645.csv",
+            "octets": 2853679,
+            "sha256": "34f71f2f3c6297d0731e75b158f92f90a1e9a2ef6850ec5cb9ddcc6846c1d506"
+          },
+          {
+            "fichier": "dr3_5.669645_5.689894.csv",
+            "octets": 2881665,
+            "sha256": "4fc0c491616b769a75e9b5219c1f226d7deb0be2601caa1dee695cb2cc15cb79"
+          },
+          {
+            "fichier": "dr3_5.689894_5.710435.csv",
+            "octets": 2834256,
+            "sha256": "8e5d361a256a242fe8cbee3949682a4d4233a958d49d675721a9729c60cec22f"
+          },
+          {
+            "fichier": "dr3_5.710435_5.731276.csv",
+            "octets": 2925004,
+            "sha256": "9936911478ff86c839bf5bd02959821e967b523c8ad71aa2b53814a9576de4c5"
+          },
+          {
+            "fichier": "dr3_5.731276_5.752425.csv",
+            "octets": 2868253,
+            "sha256": "3f4b1a288226c38830be632032bafe57af8b27a9ce8f6ffc67ae516d2ddeafb3"
+          },
+          {
+            "fichier": "dr3_5.752425_5.773889.csv",
+            "octets": 2894147,
+            "sha256": "5576fb8d3ff8bc9d27f399027ad80068cd3811554ed2bb67f4439b74494ca1c5"
+          },
+          {
+            "fichier": "dr3_5.773889_5.795678.csv",
+            "octets": 2846765,
+            "sha256": "881cda5640a021cebbb067d29673f564d7dfcbdbe0fdb1386adec386115f1211"
+          },
+          {
+            "fichier": "dr3_5.795678_5.817799.csv",
+            "octets": 2871435,
+            "sha256": "94e122976716f8048608710a3469a9dd0d20fb968766a49f12758998f906ac92"
+          },
+          {
+            "fichier": "dr3_5.817799_5.840262.csv",
+            "octets": 2880761,
+            "sha256": "cad38c6c905535eaa1ec8f0c05ad890b214707bdebd2dd7ddf1238194f1d7b80"
+          },
+          {
+            "fichier": "dr3_5.840262_5.863076.csv",
+            "octets": 2879591,
+            "sha256": "3d36cd9c79a6f3c8f461b4e0f208c9fd59cc4f3ed3e489ba0018c1ed92647bf8"
+          },
+          {
+            "fichier": "dr3_5.863076_5.886250.csv",
+            "octets": 2893232,
+            "sha256": "fcd1712d76e23452e2de01f0be3bef7a6973bd9d1b038130a56b52653112d1f1"
+          },
+          {
+            "fichier": "dr3_5.886250_5.909795.csv",
+            "octets": 2933755,
+            "sha256": "af2923939874996c9248e616569f8e1bc38447b973155620a2e39b6e9107ad18"
+          },
+          {
+            "fichier": "dr3_5.909795_5.933722.csv",
+            "octets": 2933609,
+            "sha256": "12b7323bca57d728ff325bfa6b67240125271793eaa56ebd22523ef7b4ea0124"
+          },
+          {
+            "fichier": "dr3_5.933722_5.958041.csv",
+            "octets": 2936811,
+            "sha256": "f03453d1a86480f8b09a07c358deb38dea9e3a4284611c722f164e569fd7fb6b"
+          },
+          {
+            "fichier": "dr3_5.958041_5.982763.csv",
+            "octets": 2919401,
+            "sha256": "17ec764573c1c2bc0de57d85462b986856aee518f6e2981dc20198c290cb0591"
+          },
+          {
+            "fichier": "dr3_5.982763_6.007901.csv",
+            "octets": 2939530,
+            "sha256": "9161674c8c8fa492c03f8f1b22d313c1854cac6110992976be8bf05c243fc963"
+          },
+          {
+            "fichier": "dr3_6.007901_6.033467.csv",
+            "octets": 3008166,
+            "sha256": "bf1a7b0fe0b9d5131585590026a7c911e06f49076c2ca65ec4a76393c1d6bde1"
+          },
+          {
+            "fichier": "dr3_6.033467_6.059473.csv",
+            "octets": 3008634,
+            "sha256": "9873ccd45b574d074b86123dc2aa70a18661effbc4f7d48cf48e052b00af2451"
+          },
+          {
+            "fichier": "dr3_6.059473_6.085934.csv",
+            "octets": 2987707,
+            "sha256": "e4aa75c435b2b5b3b0fab35c0170c052c527323ee165c8aaa57a1731315f72fd"
+          },
+          {
+            "fichier": "dr3_6.085934_6.112864.csv",
+            "octets": 3017060,
+            "sha256": "3ded489e8daf7facd2f5dec45bbf5b8f228a6ab08062c204f67d360363f2fdc9"
+          },
+          {
+            "fichier": "dr3_6.112864_6.140276.csv",
+            "octets": 3006681,
+            "sha256": "fd3ddfd9bc3366ddc822fee655ef185a8748abb5e78a2436eb883177f85e273f"
+          },
+          {
+            "fichier": "dr3_6.140276_6.168187.csv",
+            "octets": 2997642,
+            "sha256": "aff3f44ef7a7365ae8e8a3304408cf3372545862af6e0ee5c1f409de8bd337e0"
+          },
+          {
+            "fichier": "dr3_6.168187_6.196612.csv",
+            "octets": 3041794,
+            "sha256": "d31303054ef5b51c251915a1fbf6615e0127efa1dab794fd05767bb99de98b98"
+          },
+          {
+            "fichier": "dr3_6.196612_6.225568.csv",
+            "octets": 3031578,
+            "sha256": "60d4f4cd52b25389997edd4f93c633d6e6b7f2b3716911f9b87a62e918229299"
+          },
+          {
+            "fichier": "dr3_6.225568_6.255074.csv",
+            "octets": 3063943,
+            "sha256": "f74d6b6b01096e82ca7ad6fa569c726e7c9aeb8ad5e6b2b0241b965625612de8"
+          },
+          {
+            "fichier": "dr3_6.255074_6.285147.csv",
+            "octets": 3031739,
+            "sha256": "171c820930c4162d253c5615b942e05c1100281cdfc6830e5771ca285d6e2cbe"
+          },
+          {
+            "fichier": "dr3_6.285147_6.315807.csv",
+            "octets": 3065649,
+            "sha256": "3c1168f88683fe9c4145784605c379056a65c442a6d74c11936f58fe7da37fe4"
+          },
+          {
+            "fichier": "dr3_6.315807_6.347074.csv",
+            "octets": 3062281,
+            "sha256": "76ed5693accf0e7cf8a9a20a187a2db03b442bde69906434206807a2f1371b89"
+          },
+          {
+            "fichier": "dr3_6.347074_6.378969.csv",
+            "octets": 3131072,
+            "sha256": "6f5a8e9b510dd0d673ba031322ffe6018d795b90afd9702325a486b88622404f"
+          },
+          {
+            "fichier": "dr3_6.378969_6.411515.csv",
+            "octets": 3152760,
+            "sha256": "009b4945b81cab1028e9864df7d299186a05e7953f3e2cdbb4a9c0694339b84f"
+          },
+          {
+            "fichier": "dr3_6.411515_6.444736.csv",
+            "octets": 3123435,
+            "sha256": "1e6350d34a20f9b994bf4e47ac9e1cb3dd1f8098f672583a378611e1084d9831"
+          },
+          {
+            "fichier": "dr3_6.444736_6.478656.csv",
+            "octets": 3103172,
+            "sha256": "f841f605fac94da6127f53dd429e3938ab41ee6511a925ac976d7fe4b612b537"
+          },
+          {
+            "fichier": "dr3_6.478656_6.513302.csv",
+            "octets": 3118456,
+            "sha256": "2fc5acf62288e83f7fc29f12410ecbcde42402cac9e5edd137d5b5196b78c902"
+          },
+          {
+            "fichier": "dr3_6.513302_6.548701.csv",
+            "octets": 3105936,
+            "sha256": "84346992ff02b108a7b4b3a67532f3956538976cddab9c5c900fb5ab64049282"
+          },
+          {
+            "fichier": "dr3_6.548701_6.584883.csv",
+            "octets": 3142117,
+            "sha256": "b23e28184def1a1497a548e43ff0cd5b0d5617a5a16ca1da8a752ae6eb508160"
+          },
+          {
+            "fichier": "dr3_6.584883_6.621877.csv",
+            "octets": 3192613,
+            "sha256": "fbb1ff23379cfab4fe6f358afeb0acfc24d7e774a2b2481a729e6659c608eb18"
+          },
+          {
+            "fichier": "dr3_6.621877_6.659717.csv",
+            "octets": 3185098,
+            "sha256": "47f82f7d9d86cd18bb50f0b0cecef7aed8ea3e216c47114f2f73c8f1d0857d12"
+          },
+          {
+            "fichier": "dr3_6.659717_6.698438.csv",
+            "octets": 3190049,
+            "sha256": "a379f67b86a124500c7285f353b7b9c95075259f7ebe1c05894e58b13f403f60"
+          },
+          {
+            "fichier": "dr3_6.698438_6.738074.csv",
+            "octets": 3191420,
+            "sha256": "6a27a803745624329e9de0570ae8bd8c543fd485c6cb55284515ce7424e1c558"
+          },
+          {
+            "fichier": "dr3_6.738074_6.778666.csv",
+            "octets": 3234455,
+            "sha256": "4ca6a72472b1d50537ffe0555996ca766645d11e282b74002302cec436576f31"
+          },
+          {
+            "fichier": "dr3_6.778666_6.820254.csv",
+            "octets": 3235627,
+            "sha256": "02bbf22277670685bb9466bdc84238d10e39598f3b853e15c9d787544a504d76"
+          },
+          {
+            "fichier": "dr3_6.820254_6.862882.csv",
+            "octets": 3243341,
+            "sha256": "a723237c97282a5fb6e3df09807109100a8c6ee61a091c18f0479c6c9a569ebd"
+          },
+          {
+            "fichier": "dr3_6.862882_6.906595.csv",
+            "octets": 3258686,
+            "sha256": "4643d9a5a39c2fdfe909197ac627ab0c5093ae7fba095bea7cd28572fea108bf"
+          },
+          {
+            "fichier": "dr3_6.906595_6.951445.csv",
+            "octets": 3271008,
+            "sha256": "847702675e5f47e2644b235567b8b51923e01f52a1fa0a35850c817c06c65699"
+          },
+          {
+            "fichier": "dr3_6.951445_6.997482.csv",
+            "octets": 3308483,
+            "sha256": "0d19c3e087d4f89f22ff3ff10b4de1e230b9a169643cf53344ed9d362ad8df81"
+          },
+          {
+            "fichier": "dr3_6.997482_7.044764.csv",
+            "octets": 3360630,
+            "sha256": "7818085429527b8f7c35d21902fc61b897da0193f0f5897b0ee7b0bd9ac02dee"
+          },
+          {
+            "fichier": "dr3_7.044764_7.093350.csv",
+            "octets": 3348052,
+            "sha256": "2d188626e842bb9a1a610796312c5fd0536eeda72e1b639910f3fd4309b7122e"
+          },
+          {
+            "fichier": "dr3_7.093350_7.143305.csv",
+            "octets": 3334111,
+            "sha256": "a770ea9918fa3e9f042a25ca9a2ea368a097138711fadb38c9f4afe34650296e"
+          },
+          {
+            "fichier": "dr3_7.143305_7.194697.csv",
+            "octets": 3358353,
+            "sha256": "8fea229acc1147953c9486adc3b9b6cbd85f7112215a0b46fe70f35a48968337"
+          },
+          {
+            "fichier": "dr3_7.194697_7.247601.csv",
+            "octets": 3356681,
+            "sha256": "ab96d6669d66a45726150f5b65dc610d1471aa79036864b764f7127b088ec7bf"
+          },
+          {
+            "fichier": "dr3_7.247601_7.302097.csv",
+            "octets": 3394798,
+            "sha256": "1e361e4e3ae846f4ca37ac0b7c64ea5efb8aaec28d06d2f34ee9a914887e0e68"
+          },
+          {
+            "fichier": "dr3_7.302097_7.358269.csv",
+            "octets": 3436041,
+            "sha256": "8712e72c5d475ba86a90162110c6fe3148fd952dda4c921a128ee2c60af5d292"
+          },
+          {
+            "fichier": "dr3_7.358269_7.416210.csv",
+            "octets": 3499013,
+            "sha256": "61dbe765c7be810ddc7ca0921c1692f19fb50f36fb60cd2df7053104926fe1f1"
+          },
+          {
+            "fichier": "dr3_7.416210_7.476021.csv",
+            "octets": 3436609,
+            "sha256": "625b79f4256ac651d0be22d7a9a04cec868fb5a57d5775c75ece58d02775a6bd"
+          },
+          {
+            "fichier": "dr3_7.476021_7.537809.csv",
+            "octets": 3459808,
+            "sha256": "7e3a99199f679525dacfc1aeed4c6e6b2b52a22121a133592460820736a16fdd"
+          },
+          {
+            "fichier": "dr3_7.537809_7.601692.csv",
+            "octets": 3439392,
+            "sha256": "a033cef824e111d9af2b8428985ef5a2b0ff9ac47be3297dbf5275e2d1b1460f"
+          },
+          {
+            "fichier": "dr3_7.601692_7.667797.csv",
+            "octets": 3495504,
+            "sha256": "d0c350a0ef7199969ff92bf924440c68928ef4424e38161adf55f347087a899f"
+          },
+          {
+            "fichier": "dr3_7.667797_7.736263.csv",
+            "octets": 3456112,
+            "sha256": "30c8cccefcfa19ec9367b2921541e80cc6cca58ea6b5c76173a85393ebc93e68"
+          },
+          {
+            "fichier": "dr3_7.736263_7.807242.csv",
+            "octets": 3512047,
+            "sha256": "4d58107963acf066d6425434bcd83b637c4b79fefe597a88f50351cf44d5fcb1"
+          },
+          {
+            "fichier": "dr3_7.807242_7.880899.csv",
+            "octets": 3468810,
+            "sha256": "11b276165c28cf7207dbb86a465dd35c3e13b4467a1e546b2e7bbe0ff8f84dfe"
+          },
+          {
+            "fichier": "dr3_7.880899_7.957418.csv",
+            "octets": 3542438,
+            "sha256": "def5fbe70014b86c5bb35807103860182883375f0089d380dfbbb3a7a3d7fc25"
+          },
+          {
+            "fichier": "dr3_7.957418_8.036997.csv",
+            "octets": 3607924,
+            "sha256": "022201eaaf2c20b99da00759f1f8c0dc6ddf537bb0d7f1b9f06646b9943a20a1"
+          },
+          {
+            "fichier": "dr3_8.036997_8.119859.csv",
+            "octets": 3552894,
+            "sha256": "a088184d7eeb7bca8ccdd4d68d4763066a73d93172517ca11111d9282ac5fa0a"
+          },
+          {
+            "fichier": "dr3_8.119859_8.206247.csv",
+            "octets": 3523783,
+            "sha256": "271f6bf9780bc5ea8688a120fc5985fc2a725c431da250903825be35dd92b5ea"
+          },
+          {
+            "fichier": "dr3_8.206247_8.296432.csv",
+            "octets": 3549039,
+            "sha256": "245fcb4f31dfe844053b9fad620be66962e1a93e7481cd1068abfe190b6c49ab"
+          },
+          {
+            "fichier": "dr3_8.296432_8.390718.csv",
+            "octets": 3639577,
+            "sha256": "8ae56937921bb7f92e49a7df0bd41faa14dd9da1fa361fc7dc15a02c80614619"
+          },
+          {
+            "fichier": "dr3_8.390718_8.489441.csv",
+            "octets": 3573399,
+            "sha256": "3f970a126df8611fd19124e20a775377466934362e2af037e9902de203a81f1d"
+          },
+          {
+            "fichier": "dr3_8.489441_8.592981.csv",
+            "octets": 3683437,
+            "sha256": "c3b900db92268f3c8bd109746bb2089aad29481e29d4afe57b74d3a097f11758"
+          },
+          {
+            "fichier": "dr3_8.592981_8.701765.csv",
+            "octets": 3695969,
+            "sha256": "a409fd309e58661f81f8fb8abb9399c611f4bdbe13a602d86f5713d491fe3029"
+          },
+          {
+            "fichier": "dr3_8.701765_8.816275.csv",
+            "octets": 3732571,
+            "sha256": "b070650cd627ca1453726ccab4c8e738442e1ebc7d0f451eee17edb6716e2294"
+          },
+          {
+            "fichier": "dr3_8.816275_8.937061.csv",
+            "octets": 3742058,
+            "sha256": "2653c7584f4595e0f0e9271eca4d6699947d4fc96b9a6e23d7d53399bc18e7ea"
+          },
+          {
+            "fichier": "dr3_8.937061_9.064750.csv",
+            "octets": 3797176,
+            "sha256": "5be361449a92fc4303b757d3463abfec46bc50465d25f3a9c1b161569dc56043"
+          },
+          {
+            "fichier": "dr3_9.064750_9.200065.csv",
+            "octets": 3845416,
+            "sha256": "3a773cb6bf1de60cbb9b39736d2985833d3048a76ff0ef794513fce618bb751e"
+          },
+          {
+            "fichier": "dr3_9.200065_9.343839.csv",
+            "octets": 3830440,
+            "sha256": "50e0a2910850f0abe9559598b63200d95fda42756868486180dc724e393ea6ad"
+          },
+          {
+            "fichier": "dr3_9.343839_9.497044.csv",
+            "octets": 3823938,
+            "sha256": "f17044f0aa8ca3d0455ddb694e5632c698c7a3f2615f6cd397a8f446acf2161f"
+          },
+          {
+            "fichier": "dr3_9.497044_9.660819.csv",
+            "octets": 3892136,
+            "sha256": "108177098e031d30edea3bf0fbd95e91f409f78caa15636724284c160e156435"
+          },
+          {
+            "fichier": "dr3_9.660819_9.836508.csv",
+            "octets": 3868638,
+            "sha256": "8b9088c457c5d1e21ccb7c40bfd94830b578d19a5c3966c9c6066ee6e0ce0806"
+          },
+          {
+            "fichier": "dr3_9.836508_10.025718.csv",
+            "octets": 3951964,
+            "sha256": "20ee426510a20c6d2870bfcd0f272695b7a77f4029082d574c5c322792b3dbe8"
+          }
+        ]
       }
     ]
   }

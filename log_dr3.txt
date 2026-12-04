@@ -3404,3 +3404,299 @@
  }
 }
 16:50:38 multivers : 936 spécifications ; S médian +0.097 ; part S > +0,075 : 0.60 (descriptif, pas une probabilité ; détail par axe : multiverse_dr3_par_axe.csv)
+09:24:50 catalogue complet : True ; serveur TAP : https://gea.esac.esa.int/tap-server/tap/sync
+09:25:56 2877863 étoiles, 241942 liens, 100949 paires mutuelles ; crible DR4 étoile : 1.000
+09:26:00 crible par époques absent (DR3, répétition) : ignoré
+09:26:00 [AVEUGLE] spécification principale : N = 1189 (cible 2000, minimum 1000) ; HR intercept 1.861 ; r/rM : 567 bas, 155 hauts
+09:26:00 [AVEUGLE] médianes binées (permutées, sans information physique) : [{'lo': 0.1, 'hi': 0.2, 'n': 332, 'med': 0.511}, {'lo': 0.2, 'hi': 0.5, 'n': 492, 'med': 0.528}, {'lo': 0.5, 'hi': 1.0, 'n': 210, 'med': 0.557}, {'lo': 1.0, 'hi': 2.0, 'n': 106, 'med': 0.569}, {'lo': 2.0, 'hi': 6.0, 'n': 49, 'med': 0.529}]
+09:26:00 [AVEUGLE] S permuté = +0.064 (attendu ≈ 0)
+09:26:00 effectifs par zone : x < 0.3 : 567 ; x > 1.0 : 155
+09:26:05 pente des demi-grands axes (séparations projetées, sans vitesses) : β(x < 0.3) = 1.43 [1.07 ; 1.79] ; β(x > 1.0) = 2.14 [1.64 ; 2.66]
+09:26:05 excentricité mesurée (angles v–r, sans |ṽ|) : α(x < 0.3) = 2.00 [1.27 ; 2.58] ; α(x > 1.0) = 0.50 [0.00 ; 1.15] ; scénarios : mes_central (2.0, 0.5), mes_pire_newton (2.58, 0.0), mes_pire_mond (1.34, 1.07)
+10:55:01 calibration : 50000 simulations par colonne (5341 s) ; newton +0.006 ± 0.064, mond +0.150 ± 0.072, newton_mes_central +0.096 ± 0.067, mond_mes_central +0.259 ± 0.076, newton_mes_pire_newton +0.247 ± 0.071, mond_mes_pire_newton +0.435 ± 0.080, newton_mes_pire_mond -0.048 ± 0.060, mond_mes_pire_mond +0.090 ± 0.068
+10:55:03 f_in mesuré (drapeau dr3, sans vitesses) : taux signalé 0.229 ± 0.009 sur 2016 paires candidates ; raghavan2010 0.22–0.38 ; mdwarf_pokemon 0.14–0.23
+12:42:40 complétude (simulations pures de S et enveloppe) : fraction maximale de paires perdues, par scénario et par zone, 0.0000%
+12:42:40 enveloppe de contamination (dr3_ruwe+image_pess, 6458 s) : S newtonien moyen : mdwarf_p 0.14 → +0.232, mdwarf_p 0.19 → +0.226, mdwarf_p 0.23 → +0.221, raghavan 0.22 → +0.232, raghavan 0.30 → +0.227, raghavan 0.38 → +0.224 ; séparation pire MOND vs pire Newton : -2.2 σ
+14:17:18 complétude (test conjoint) : fraction maximale de paires non reconstituées, par scénario et par zone, 0.0000%
+14:17:19 test conjoint (5679 s, 5000 simulations par scénario) : Λ moyen ± σ mond/central +8.0 ± 5.7, mond/pire_mond_f0 +4.7 ± 6.2, mond/pire_mond_f_haut +2.6 ± 5.1, newton/central -7.5 ± 5.0, newton/pire_newton_f_haut -5.0 ± 5.4
+14:17:19 contrôles avant levée : permutation OK ; injection OK ; effectifs OK ; f_in_comparaison — ; ordonnée HR calculée b = 1.8607
+14:17:19 blind terminé : marqueur de complétude écrit
+14:17:24 gel enregistré : 2026-12-04T13:17:24Z manifeste 7a5d7202141252ab
+14:17:35 [LEVÉE] {
+ "S_obs": 0.07863930893847049,
+ "p_newton_cp95": 0.9933532173289655,
+ "p_newton_gauss": 0.991323178948221,
+ "p_newton_pur": 0.12704,
+ "p_mond_cp95": 0.4475871343829096,
+ "p_mond_gauss": 0.43581420343647337,
+ "p_mond_thermique": 0.161,
+ "S_newton_mean": 0.005955399006812851,
+ "S_newton_max": 0.2472780251989336,
+ "S_mond_mean": 0.14986790510584114,
+ "S_mond_min": 0.08963982559225125,
+ "sigma_S": 0.06357503395369239,
+ "separation_sigma": 2.1158937266165188,
+ "separation_sigma_pire": -2.3176976529988584,
+ "scenarios": [
+  {
+   "hyp": "newton",
+   "scenario": "pur_thermique",
+   "k": 6352,
+   "N": 50000,
+   "p": 0.12704,
+   "p_cp95": 0.12951569053941708,
+   "p_gauss": 0.12646168364691435,
+   "S_mean": 0.005955399006812851,
+   "S_sd": 0.06357503395369239
+  },
+  {
+   "hyp": "newton",
+   "scenario": "contamination_mdwarf_pokemon_0.14",
+   "k": 19757,
+   "N": 20000,
+   "p": 0.98785,
+   "p_cp95": 0.9890964103226215,
+   "p_gauss": 0.9851539074040679,
+   "S_mean": 0.232272286982065,
+   "S_sd": 0.07066273733358246
+  },
+  {
+   "hyp": "newton",
+   "scenario": "contamination_mdwarf_pokemon_0.188",
+   "k": 19694,
+   "N": 20000,
+   "p": 0.9847,
+   "p_cp95": 0.9861001932793528,
+   "p_gauss": 0.9816105368580444,
+   "S_mean": 0.22597845992307666,
+   "S_sd": 0.07055764264830783
+  },
+  {
+   "hyp": "newton",
+   "scenario": "contamination_mdwarf_pokemon_0.234",
+   "k": 19598,
+   "N": 20000,
+   "p": 0.9799,
+   "p_cp95": 0.9815054595968857,
+   "p_gauss": 0.976564489717503,
+   "S_mean": 0.22059981585664473,
+   "S_sd": 0.07142797012732574
+  },
+  {
+   "hyp": "newton",
+   "scenario": "contamination_raghavan2010_0.225",
+   "k": 19719,
+   "N": 20000,
+   "p": 0.98595,
+   "p_cp95": 0.987291346850596,
+   "p_gauss": 0.9836353233760897,
+   "S_mean": 0.23171151290314193,
+   "S_sd": 0.07168356491877967
+  },
+  {
+   "hyp": "newton",
+   "scenario": "contamination_raghavan2010_0.301",
+   "k": 19645,
+   "N": 20000,
+   "p": 0.98225,
+   "p_cp95": 0.9837586347768295,
+   "p_gauss": 0.9802575607291893,
+   "S_mean": 0.22694021007822235,
+   "S_sd": 0.07202227458208267
+  },
+  {
+   "hyp": "newton",
+   "scenario": "contamination_raghavan2010_0.375",
+   "k": 19583,
+   "N": 20000,
+   "p": 0.97915,
+   "p_cp95": 0.980785085220642,
+   "p_gauss": 0.9772898222433973,
+   "S_mean": 0.22421560129530882,
+   "S_sd": 0.07276120399739201
+  },
+  {
+   "hyp": "mond",
+   "scenario": "thermique",
+   "k": 8050,
+   "N": 50000,
+   "p": 0.161,
+   "p_cp95": 0.16372809104679298,
+   "p_gauss": 0.1627854819777647,
+   "S_mean": 0.14986790510584114,
+   "S_sd": 0.07245496064263901
+  },
+  {
+   "hyp": "newton",
+   "scenario": "mes_central",
+   "k": 29846,
+   "N": 50000,
+   "p": 0.59692,
+   "p_cp95": 0.6005340217332904,
+   "p_gauss": 0.6036734852237863,
+   "S_mean": 0.09625758019866135,
+   "S_sd": 0.0670234978522283
+  },
+  {
+   "hyp": "mond",
+   "scenario": "mes_central",
+   "k": 335,
+   "N": 50000,
+   "p": 0.0067,
+   "p_cp95": 0.007331838835003259,
+   "p_gauss": 0.00874733473086461,
+   "S_mean": 0.25907203351122327,
+   "S_sd": 0.07593512072457341
+  },
+  {
+   "hyp": "newton",
+   "scenario": "mes_pire_newton",
+   "k": 49637,
+   "N": 50000,
+   "p": 0.99274,
+   "p_cp95": 0.9933532173289655,
+   "p_gauss": 0.991323178948221,
+   "S_mean": 0.2472780251989336,
+   "S_sd": 0.07088256961351466
+  },
+  {
+   "hyp": "mond",
+   "scenario": "mes_pire_newton",
+   "k": 0,
+   "N": 50000,
+   "p": 0.0,
+   "p_cp95": 5.991285062455488e-05,
+   "p_gauss": 4.581992193356023e-06,
+   "S_mean": 0.4351277902997474,
+   "S_sd": 0.08036234162323984
+  },
+  {
+   "hyp": "newton",
+   "scenario": "mes_pire_mond",
+   "k": 1010,
+   "N": 50000,
+   "p": 0.0202,
+   "p_cp95": 0.02126573499276824,
+   "p_gauss": 0.016752200128232798,
+   "S_mean": -0.04827675806709339,
+   "S_sd": 0.05969749992716326
+  },
+  {
+   "hyp": "mond",
+   "scenario": "mes_pire_mond",
+   "k": 22196,
+   "N": 50000,
+   "p": 0.44392,
+   "p_cp95": 0.4475871343829096,
+   "p_gauss": 0.43581420343647337,
+   "S_mean": 0.08963982559225125,
+   "S_sd": 0.06807654243427833
+  }
+ ],
+ "verdict": "Non concluant",
+ "N": 1189,
+ "binned_log10_newton_over_mond": 0.6692543639227049,
+ "unblinded_utc": "2026-12-04T13:17:28Z",
+ "freeze_manifest": "7a5d7202141252ab52470995032a5af66da6e22615f125d9dba9e92a5743973c",
+ "n_bas": 567,
+ "n_haut": 155,
+ "conjoint": {
+  "lam_obs": 3.0947813987731934,
+  "p_newton_cp95": 0.0747688826777232,
+  "p_newton_gauss": 0.06556117431294105,
+  "p_mond_cp95": 0.5532703944189925,
+  "p_mond_gauss": 0.5357329082272465,
+  "verdict": "Non concluant",
+  "scenarios": [
+   {
+    "hyp": "mond",
+    "scenario": "central",
+    "k": 957,
+    "N": 5000,
+    "p": 0.1914,
+    "p_cp95": 0.2007837800330232,
+    "p_gauss": 0.19666206753810744,
+    "S_mean": 7.991415434360504,
+    "S_sd": 5.736419773701095
+   },
+   {
+    "hyp": "mond",
+    "scenario": "pire_mond_f0",
+    "k": 1998,
+    "N": 5000,
+    "p": 0.3996,
+    "p_cp95": 0.41113525080042995,
+    "p_gauss": 0.3984562804671203,
+    "S_mean": 4.693233290672302,
+    "S_sd": 6.2113222678815685
+   },
+   {
+    "hyp": "mond",
+    "scenario": "pire_mond_f_haut",
+    "k": 2708,
+    "N": 5000,
+    "p": 0.5416,
+    "p_cp95": 0.5532703944189925,
+    "p_gauss": 0.5357329082272465,
+    "S_mean": 2.6413653270721436,
+    "S_sd": 5.0554133222985005
+   },
+   {
+    "hyp": "newton",
+    "scenario": "central",
+    "k": 98,
+    "N": 5000,
+    "p": 0.0196,
+    "p_cp95": 0.02314123758835573,
+    "p_gauss": 0.01741625999238722,
+    "S_mean": -7.495744337081909,
+    "S_sd": 5.018492880152242
+   },
+   {
+    "hyp": "newton",
+    "scenario": "pire_newton_f_haut",
+    "k": 343,
+    "N": 5000,
+    "p": 0.0686,
+    "p_cp95": 0.0747688826777232,
+    "p_gauss": 0.06556117431294105,
+    "S_mean": -5.000544279766083,
+    "S_sd": 5.362240971425868
+   }
+  ]
+ },
+ "controles": {
+  "avant_levee": {
+   "hr_ordonnee_b": 1.8607,
+   "permutation": {
+    "S_aveugle": 0.06379421558108223,
+    "moyenne_permutations": -0.0031407679771484317,
+    "ecart_type": 0.07470516511475152,
+    "z": 0.8959886971056766,
+    "ok": true
+   },
+   "injection": {
+    "S_newton_moyen": 0.005955399006812854,
+    "S_mond_moyen": 0.14986790510584116,
+    "ok": true
+   },
+   "effectifs": {
+    "n_bas": 567,
+    "n_haut": 155,
+    "ok": true
+   },
+   "f_in_comparaison": "non applicable (un seul drapeau disponible)"
+  },
+  "a_la_levee": {
+   "regime_newtonien": {
+    "S_obs": -0.05102634391432992,
+    "attendu_newton": 0.0030990689772571684,
+    "attendu_mond": 0.02279838953694573,
+    "ecart_type": 0.06755674111424832,
+    "z": -0.8011844857947352,
+    "ok": true
+   }
+  }
+ }
+}
+14:17:46 multivers : 936 spécifications ; S médian +0.097 ; part S > +0,075 : 0.60 (descriptif, pas une probabilité ; détail par axe : multiverse_dr3_par_axe.csv)
