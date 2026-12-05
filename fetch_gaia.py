@@ -9,6 +9,9 @@
   Mêmes requêtes, même serveur, mêmes contrôles de complétude ; seule change l'identité qui interroge.
 - v0.9.19 : requêtes de données asynchrones facultatives (WBT_TAP_ASYNC=1, compte enregistré requis), parce que le TAP
   synchrone coupe les requêtes DR4 après environ 60 s. Mêmes requêtes ADQL, mêmes contrôles ; comptages inchangés.
+- v0.9.20 : une coupure réseau (connexion fermée par le serveur, transfert interrompu, délai dépassé) n'abandonne plus
+  la requête : la même requête HTTP est refaite (_retry), et un job asynchrone en cours est suivi jusqu'au bout au
+  lieu d'être perdu. Aucune requête ADQL, aucun contrôle ne change.
 Usage : python fetch_gaia.py [dr3|dr4]"""
 import getpass, json, os, sys, time, requests, numpy as np, pandas as pd
 
@@ -39,27 +42,42 @@ ASYNC = os.environ.get("WBT_TAP_ASYNC") == "1"              # v0.9.19 : requête
 if ASYNC and not AUTH:
     raise SystemExit("ARRÊT : WBT_TAP_ASYNC=1 exige un compte enregistré (WBT_TAP_USER).")
 
+NET_ERR = (requests.exceptions.ConnectionError, requests.exceptions.ChunkedEncodingError, requests.exceptions.Timeout)
+RETRY_TRIES, RETRY_WAIT = 8, 10                               # v0.9.20
+
+def _retry(fn, what):
+    """v0.9.20 : refait une requête HTTP après une coupure réseau, jusqu'à RETRY_TRIES fois, RETRY_WAIT s d'écart.
+    Mesure du 04/12 (v0.9.19, DR4) : 221 tentatives sur environ 270 perdues sur « Remote end closed connection
+    without response », alors que le job continuait côté serveur ; 47 tranches en 4 h. Les erreurs HTTP et les contenus
+    inattendus ne sont pas concernés : ils restent des erreurs, traitées comme avant."""
+    for i in range(RETRY_TRIES):
+        try: return fn()
+        except NET_ERR as e:
+            if i == RETRY_TRIES - 1: raise
+            print(f"  coupure réseau ({what}) : {type(e).__name__} ; essai {i + 2}/{RETRY_TRIES} dans {RETRY_WAIT} s", flush=True)
+            time.sleep(RETRY_WAIT)
+
 def _async(query, timeout=3600, poll=5):
     """v0.9.19 : requête TAP asynchrone (UWS) pour le compte connecté. Le TAP synchrone de l'archive ESA coupe les
     requêtes DR4 après environ 60 s (HTTP 408 « Job timeout/aborted », ou réponse tronquée à 8192·k + 1 lignes), même
     pour 2 363 lignes (mesure du 04/12) ; en asynchrone, 68 182 lignes sont arrivées complètes en 246 s. Le job est
     créé en PHASE=RUN, suivi jusqu'à COMPLETED, son résultat lu, puis supprimé dans tous les cas (quota du compte)."""
     s = _session(); url = TAP_URL.rsplit("/", 1)[0] + "/async"
-    r = s.post(url, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", PHASE="RUN", QUERY=query),
-               allow_redirects=False, timeout=120)
+    r = _retry(lambda: s.post(url, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", PHASE="RUN", QUERY=query),
+                              allow_redirects=False, timeout=120), "création du job")
     job = r.headers.get("Location")
     if r.status_code not in (200, 303) or not job:
         raise RuntimeError(f"TAP async {r.status_code}: {r.content[:300]!r}")
     try:
         t, ph = time.time(), ""
         while time.time() - t < timeout:
-            ph = s.get(job + "/phase", timeout=60).text.strip()
+            ph = _retry(lambda: s.get(job + "/phase", timeout=60), "phase du job").text.strip()
             if ph in ("COMPLETED", "ERROR", "ABORTED"): break
             time.sleep(poll)
         if ph != "COMPLETED":
-            err = s.get(job + "/error", timeout=60).content[:300] if ph == "ERROR" else b""
+            err = _retry(lambda: s.get(job + "/error", timeout=60), "erreur du job").content[:300] if ph == "ERROR" else b""
             raise RuntimeError(f"TAP async : phase {ph or 'inconnue'} après {time.time() - t:.0f} s {err!r}")
-        return s.get(job + "/results/result", timeout=600).content
+        return _retry(lambda: s.get(job + "/results/result", timeout=600), "résultat du job").content
     finally:
         try: s.post(job, data=dict(ACTION="DELETE"), allow_redirects=False, timeout=60)
         except Exception: pass
@@ -85,7 +103,7 @@ def server_count(release):
     sch = CFG["tap"]["schema"][release]; t = CFG["tap"]
     q = (f"SELECT COUNT(*) AS n FROM {sch}.gaia_source WHERE parallax > {t['plx_min_catalog']} "
          f"AND parallax_over_error > {t['snr_catalog']}")
-    r = _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300)
+    r = _retry(lambda: _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300), "comptage")
     return int(r.text.strip().splitlines()[-1])
 
 def slice_count(release, lo, hi):
@@ -93,7 +111,7 @@ def slice_count(release, lo, hi):
     sch = CFG["tap"]["schema"][release]
     q = (f"SELECT COUNT(*) AS n FROM {sch}.gaia_source WHERE parallax >= {lo:.6f} AND parallax < {hi:.6f} "
          f"AND parallax_over_error > {CFG['tap']['snr_catalog']}")
-    r = _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300)
+    r = _retry(lambda: _session().post(TAP_URL, data=dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q), timeout=300), "comptage")
     return int(r.text.strip().splitlines()[-1])
 
 def fetch_range(release, lo, hi, outdir, depth=0):
