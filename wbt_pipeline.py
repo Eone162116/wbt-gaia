@@ -44,10 +44,14 @@ def load_catalog(pattern="s40_*.csv"):
     return df
 
 # --------------------------------------------------------------------------- liens compagnons
-def find_links(df, snr_main=40.0, plx_main=6.4, rmax_au=1e5, chunk=40000):
+def find_links(df, snr_main=40.0, plx_main=6.4, rmax_au=1e5, chunk=40000, budget=20_000_000, progress=False):
     """Pour chaque étoile 'principale' (S/N>snr_main), liste les compagnons co-mouvants
     dans le catalogue large (rayon projeté < rmax_au). Critères El-Badry & Rix 2018 / El-Badry+2021 :
-    parallaxes compatibles à 3 sigma ; |dmu| < 0.44 plx^1.5 theta^-0.5 + 2 sigma_dmu (M=5 Msun)."""
+    parallaxes compatibles à 3 sigma ; |dmu| < 0.44 plx^1.5 theta^-0.5 + 2 sigma_dmu (M=5 Msun).
+    v0.9.21 : calcul par sous-lots d'au plus `budget` paires candidates (mémoire bornée), même résultat, dans le même
+    ordre, que la version précédente. Sur DR4 (06/12/2026), environ 1,1e10 candidats au total, dont 73 % issus des
+    ~23 000 principales à parallaxe > 100 mas (au-delà de 20 mas, 84 % des principales DR4 ont
+    astrometry_origin = gaia_source_environment et 88 % unreliable_astrometry, deux exclusions de star_screen_dr4) ; la v0.9.20 demandait 13,9 Gio pour un seul tableau."""
     xyz = df[["x", "y", "z"]].values
     tree = cKDTree(xyz)
     main = np.where((df.snr.values > snr_main) & (df.parallax.values > plx_main))[0]
@@ -55,25 +59,35 @@ def find_links(df, snr_main=40.0, plx_main=6.4, rmax_au=1e5, chunk=40000):
     pmra, pmde = df.pmra.values, df.pmdec.values
     epa, epd = df.pmra_error.values, df.pmdec_error.values
     I, J = [], []
+    import time as _time; t0 = _time.time(); n_cand = 0
     for c0 in range(0, len(main), chunk):
-        idx = main[c0:c0+chunk]
-        theta = rmax_au / (1000.0 / plx[idx]) / ARCSEC_PER_RAD          # rad
-        r = 2*np.sin(theta/2)
-        lists = tree.query_ball_point(xyz[idx], r=r)
-        n = np.fromiter((len(l) for l in lists), int, len(lists))
-        ii = np.repeat(idx, n); jj = np.concatenate([np.asarray(l, int) for l in lists])
-        keep = ii != jj
-        ii, jj = ii[keep], jj[keep]
-        # séparation angulaire
-        dot = np.clip((xyz[ii]*xyz[jj]).sum(1), -1, 1)
-        th_as = np.arccos(dot) * ARCSEC_PER_RAD
-        s_au = th_as * 1000.0 / plx[ii]
-        ok = s_au < rmax_au
-        ok &= np.abs(plx[ii]-plx[jj]) < 3*np.hypot(eplx[ii], eplx[jj])
-        dmu = np.hypot(pmra[ii]-pmra[jj], pmde[ii]-pmde[jj])
-        sdmu = np.sqrt(epa[ii]**2+epa[jj]**2+epd[ii]**2+epd[jj]**2)
-        ok &= dmu < 0.44*plx[ii]**1.5*np.maximum(th_as, 1e-3)**-0.5 + 2*sdmu
-        I.append(ii[ok]); J.append(jj[ok])
+        idx_c = main[c0:c0+chunk]
+        theta = rmax_au / (1000.0 / plx[idx_c]) / ARCSEC_PER_RAD        # rad
+        r_c = 2*np.sin(theta/2)
+        # v0.9.21 : sous-lots bornés en nombre de candidats (budget), résultat identique à la v0.9.20
+        n_c = tree.query_ball_point(xyz[idx_c], r=r_c, return_length=True)
+        start = 0
+        while start < len(idx_c):
+            stop = start + max(1, int(np.searchsorted(np.cumsum(n_c[start:]), budget, side="right")))
+            idx, r = idx_c[start:stop], r_c[start:stop]; start = stop
+            lists = tree.query_ball_point(xyz[idx], r=r, return_sorted=True)
+            n = np.fromiter((len(l) for l in lists), int, len(lists))
+            ii = np.repeat(idx, n); jj = np.concatenate([np.asarray(l, int) for l in lists]); del lists
+            keep = ii != jj
+            ii, jj = ii[keep], jj[keep]; n_cand += len(ii)
+            # séparation angulaire
+            dot = np.clip((xyz[ii]*xyz[jj]).sum(1), -1, 1)
+            th_as = np.arccos(dot) * ARCSEC_PER_RAD
+            s_au = th_as * 1000.0 / plx[ii]
+            ok = s_au < rmax_au
+            ok &= np.abs(plx[ii]-plx[jj]) < 3*np.hypot(eplx[ii], eplx[jj])
+            dmu = np.hypot(pmra[ii]-pmra[jj], pmde[ii]-pmde[jj])
+            sdmu = np.sqrt(epa[ii]**2+epa[jj]**2+epd[ii]**2+epd[jj]**2)
+            ok &= dmu < 0.44*plx[ii]**1.5*np.maximum(th_as, 1e-3)**-0.5 + 2*sdmu
+            I.append(ii[ok]); J.append(jj[ok])
+        if progress:
+            print(f"  liens : {min(c0+chunk, len(main))}/{len(main)} principales, {n_cand:.3g} candidats, "
+                  f"{sum(len(x) for x in I)} liens, {_time.time()-t0:.0f} s", flush=True)
     return np.concatenate(I), np.concatenate(J)
 
 # --------------------------------------------------------------------------- paires + cinématique

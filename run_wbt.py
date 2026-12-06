@@ -48,7 +48,7 @@ if STAGE in ("fetch", "all"):
     if not ok: raise SystemExit(f"Catalogue incomplet : lance « python fetch_gaia.py repair {REL} » puis relance fetch.")   # v0.9.1
 
 if STAGE in ("build", "all"):
-    df = load_catalog(pattern); I, J = find_links(df, snr_main=P["snr_main"], plx_main=1000/(1.05*max(CFG["multiverse"]["dmax"])))
+    df = load_catalog(pattern); I, J = find_links(df, snr_main=P["snr_main"], plx_main=1000/(1.05*max(CFG["multiverse"]["dmax"])), progress=True)
     Pp = build_pairs(df, I, J, snr_main=P["snr_main"]); K = kinematics(df, Pp)
     log(f"{len(df)} étoiles, {len(I)} liens, {len(Pp)} paires mutuelles ; crible DR4 étoile : {df.scr4_star.mean():.3f}")
     if REL == "dr4":                      # flags de all_source_flags pour les seuls candidats plausibles
